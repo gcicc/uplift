@@ -1,5 +1,13 @@
 [
  {
+  "date": "2026-12-01",
+  "nct": "NCT03824106",
+  "row": "exercise",
+  "title": "Frailty Rehabilitation",
+  "kind": "status",
+  "detail": "recruiting \u2192 status unknown"
+ },
+ {
   "date": "2026-11-25",
   "nct": "NCT04742777",
   "row": "mtor",
