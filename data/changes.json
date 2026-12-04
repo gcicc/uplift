@@ -1,5 +1,21 @@
 [
  {
+  "date": "2026-12-04",
+  "nct": "NCT06748625",
+  "row": "exercise",
+  "title": "Efficacy of a Multidomain Intervention on Lifestyle Risk Factors for Dementia Prevention",
+  "kind": "phase",
+  "detail": "phase 3 \u2192 n.a."
+ },
+ {
+  "date": "2026-12-04",
+  "nct": "NCT06611228",
+  "row": "sleep",
+  "title": "Optimizing Prevention of Hospital-Acquired Disability Through Multidomain Interventions",
+  "kind": "status",
+  "detail": "recruiting \u2192 active, not recruiting"
+ },
+ {
   "date": "2026-12-02",
   "nct": "NCT06248723",
   "row": "exercise",
