@@ -1,8 +1,10 @@
 ---
 name: uplift
 type: maintain
-category: building
-updated: 2026-11-11
+category: signals
+updated: 2026-12-09
+audience: non-family
+stage: live
 tier: 02-Maintain
 url: https://gcicc.github.io/uplift/
 note: third sister site to HANGAR and OVERHANG; moved from 01-Active-Projects 2026-11-11 (slice 2 still open)
@@ -10,6 +12,16 @@ note: third sister site to HANGAR and OVERHANG; moved from 01-Active-Projects 20
 # UPLIFT — next steps
 
 ## Where this stands
+
+**2026-12-09 (K10): tabs + Supplements tab + cortisol rows.** Main page is now tabbed
+(What to act on · Pipeline with lane filter · Changes · Supplements · Method & sources);
+without JS the panels stack. The natural-supplements table (79 items, 163 claims) renders
+from `data/supplements.json`, exported by `../natural-supplements/build.py`; edit
+`verify/*.json` there, rebuild, then `python run.py --render` here. New tracked rows:
+`hsd1` (11β-HSD1 inhibitors: Xanamem, clofutriben; 15 trials, 3 active) and `dhea`
+(DHEA for aging; 9 trials, 0 active). Considered and left out: relacorilant (oncology and
+Cushing's), ashwagandha (1 registered aging trial, a combination product), a broad
+"cortisol in aging" query (grab-bag). 20 programs, 377 trials, 123 active. 17 tests pass.
 
 **2026-10-31 (K9): analysis-plan grades** (`uplift/grade.py`). Active trials: A 48, B 56,
 C 8, D 10. Both Dispenza studies D (registered 724 days after start / after primary

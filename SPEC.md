@@ -24,6 +24,7 @@ with HANGAR (SpaceX & Tesla) and OVERHANG (AI), built the same way.
 | K7 | The main page opens with an actionable summary, even when the action is "keep your eye on this". Built from fixed, printed rules; a reading list, not medical advice | "this page needs an 'actionable summary' at the top" (2026-10-31) |
 | K8 | Devices are not held to randomization: a sham-controlled brain implant is not a realistic design. They are exempt from "no randomized trial yet" and shown by device stage (early feasibility, feasibility, pivotal), read from registry titles. Basis: FDA RISE workshop 2026-09-29 (Session 1 nonrandomized designs; Session 4 BCI pivotal studies in ALS) | "wash this against FDA guidance ... RISE FDA workshop"; "you cant do rct with brain implat!" (2026-10-31) |
 | K9 | Trials are graded on the planned analysis, not the design ("like a good statistician"). Five registry-field criteria, 0–2 each, inapplicable ones left out: prospective registration; focused primary endpoint; SAP/protocol posted (once results are posted); stated comparison, randomized or within-subject change (not scored for safety/feasibility-only endpoints); results reported where FDAAA requires them. Grade = share of available points (A ≥ 85%, B ≥ 65%, C ≥ 45%, D). Replaces the "no randomized trial" panel with "weakest analysis plans"; "readout soon" and "watch" require grade A/B | "you can't get control arm or randomize ... grade instead on planned analysis plan"; "Like good statistician" (2026-10-31) |
+| K10 | The supplements claims table (`02-Maintain/natural-supplements`, 79 items, 163 claims) joins UPLIFT as its own tab, and the main page becomes tabbed (What to act on · Pipeline · Changes · Supplements · Method & sources; Claims stays its own page). The table is a fixed review exported by that project's `build.py` into `data/supplements.json`, never edited here. Its grades were written by Claude agents and the tab says so; the trial pipeline stays LLM-free. Cortisol-axis programs added the same day: 11β-HSD1 inhibitors (first in class) and DHEA for aging | "where is my table about supplements and their claims? uplift has become very long - can we redesign the page with tabs?"; "cortisol and longevity ... add this to uplift along with tangentially related topics" (2026-12-09) |
 
 ## Pages
 
@@ -81,7 +82,7 @@ with HANGAR (SpaceX & Tesla) and OVERHANG (AI), built the same way.
 ## Out of scope (v1)
 
 - Greg's own health data, appraisals and `register.csv` (public site; see A1).
-- Me-too drugs (K1). Supplements without a registered trial.
+- Me-too drugs (K1). Supplements without a registered trial on the trial board (the Supplements tab, K10, is a separate fixed review).
 - Any LLM in the pipeline: selection, gating and status are deterministic.
 - Paid data sources.
 

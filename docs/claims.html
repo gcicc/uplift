@@ -94,18 +94,62 @@ td.gA b { background: var(--accent); color: var(--panel); }
 td.gB b { border: 1px solid var(--accent); color: var(--accent); }
 td.gC b { border: 1px solid var(--warn); color: var(--warn); }
 td.gD b { background: var(--stale); color: var(--panel); }
+
+/* Tabs (2026-12-09). Without script, panels stack and the nav works as anchor links. */
+nav.tabs { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 14px; font-size: 15px; }
+nav.tabs a { text-decoration: none; color: var(--muted); padding: 6px 12px; border: 1px solid var(--rule); border-radius: 6px 6px 0 0; border-bottom: none; background: var(--bg); }
+nav.tabs a:hover { color: var(--ink); }
+nav.tabs a[aria-selected="true"] { color: var(--ink); background: var(--panel); border-color: var(--ink); font-weight: 600; }
+nav.tabs a.toc-claims { color: var(--accent); font-weight: 600; border-color: transparent; margin-left: auto; }
+.js-tabs .panel > section:last-of-type { border-bottom: none; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0 4px; }
+.chips button { font: inherit; font-size: 13px; padding: 3px 10px; border: 1px solid var(--rule); border-radius: 14px; background: var(--panel); color: var(--ink); cursor: pointer; }
+.chips button[aria-pressed="true"] { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+.chips input, .chips select { font: inherit; font-size: 14px; padding: 4px 8px; border: 1px solid var(--rule); border-radius: 4px; background: var(--panel); color: var(--ink); }
+.chips input { min-width: 16rem; }
+
+/* Supplements table */
+.v { display: inline-block; border-radius: 4px; padding: 0 6px; font-weight: 600; font-size: 12px; }
+.v.Supported { background: #cfead6; color: #0d4421; } .v.Partial { background: #e3eec2; color: #3a4a08; }
+.v.Weak { background: #fbeab5; color: #5a4300; } .v.Unsupported { background: #e4e4e4; color: #333; }
+.v.Contradicted { background: #f6cfc9; color: #701a10; }
+.chips button.v { border: 1px solid transparent; }
+.chips button.v[aria-pressed="true"] { box-shadow: inset 0 0 0 2px currentColor; }
+table.legend { width: auto; margin-bottom: 14px; }
+table.legend td { padding: 3px 8px; }
+.s-wrap { max-height: 80vh; border: 1px solid var(--rule); }
+#s-t { min-width: 980px; table-layout: fixed; font-size: 13px; }
+#s-t th { position: sticky; top: 0; background: var(--panel); z-index: 1; }
+#s-t th button { all: unset; cursor: pointer; }
+#s-t th button:focus-visible { outline: 2px solid var(--accent); }
+#s-t th[aria-sort="ascending"] button::after { content: " ▲"; }
+#s-t th[aria-sort="descending"] button::after { content: " ▼"; }
+#s-t th:nth-child(1) { width: 10%; } #s-t th:nth-child(2) { width: 11%; } #s-t th:nth-child(3) { width: 9%; }
+#s-t th:nth-child(4) { width: 23%; } #s-t th:nth-child(5) { width: 13%; } #s-t th:nth-child(6) { width: 18%; }
+#s-t th:nth-child(7) { width: 8%; } #s-t th:nth-child(8) { width: 8%; }
+#s-t td { overflow-wrap: break-word; }
+#s-t .eff { margin: 6px 0 0; }
+#s-t ol { padding-left: 1.1rem; margin: 4px 0; }
+#s-t summary { cursor: pointer; color: var(--accent); }
+@media (max-width: 640px) {
+  nav.tabs a { padding: 5px 8px; font-size: 14px; }
+  nav.tabs a.toc-claims { margin-left: 0; }
+  .chips input { min-width: 0; width: 100%; }
+  #s-t th:nth-child(5), #s-t td:nth-child(5) { display: table-cell; }
+}
 </style>
 <link rel="stylesheet" href="https://gcicc.github.io/suite/network.css">
-<script src="https://gcicc.github.io/suite/network.js" data-section="uplift" data-built="2026-12-09 11:22 UTC" data-next="every 6h" defer></script>
+<script src="https://gcicc.github.io/suite/network.js" data-section="uplift" data-built="2026-12-09 16:13 UTC" data-next="every 6h" defer></script>
 </head>
 <body>
 <main>
 <header class="mast">
   <h1><a href="index.html">UPLIFT</a></h1>
   <p class="dek">Living longer and doing more, tracked through registered trials, not press releases.</p>
-  <div class="meta">Built 2026-12-09 11:22 UTC · 18 tracked programs · 353 registered trials (120 active) · no LLM anywhere in the pipeline</div>
+  <div class="meta">Built 2026-12-09 16:13 UTC · 20 tracked programs · 377 registered trials (123 active) · no LLM in the trial pipeline · 79 supplements, 163 claims graded</div>
   <nav class="toc">
     <a href="index.html">← Trials &amp; readouts</a>
+    <a href="index.html#tab-supplements">Supplements</a>
     <a href="#ledger">Claims ledger</a>
     <a href="#speculative">Speculative</a>
     <a href="#followup">Follow-up links</a>
@@ -135,7 +179,7 @@ td.gD b { background: var(--stale); color: var(--panel); }
   <h2>Sources and freshness</h2>
   <div class="tbl-wrap"><table>
     <tr><th>Source</th><th>Fetched</th><th>Age</th><th>Last error</th></tr>
-    <tr><td>ctgov</td><td>2026-12-08 18:26</td><td class="">16h</td><td></td></tr>
+    <tr><td>ctgov</td><td>2026-12-09 16:10</td><td class="">2m</td><td></td></tr>
   </table></div>
   <p>Trial data: <a href="https://clinicaltrials.gov/">ClinicalTrials.gov</a> (U.S. National Library of Medicine). A failed fetch keeps the last good copy and is flagged here.</p>
 </footer>

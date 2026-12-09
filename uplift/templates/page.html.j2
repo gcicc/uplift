@@ -14,22 +14,25 @@
 <header class="mast">
   <h1><a href="index.html">UPLIFT</a></h1>
   <p class="dek">Living longer and doing more, tracked through registered trials, not press releases.</p>
-  <div class="meta">Built {{ p.meta.generated }} UTC · {{ p.counts.tracked }} tracked programs · {{ p.counts.trials }} registered trials ({{ p.counts.active }} active) · no LLM anywhere in the pipeline</div>
-  <nav class="toc">
+  <div class="meta">Built {{ p.meta.generated }} UTC · {{ p.counts.tracked }} tracked programs · {{ p.counts.trials }} registered trials ({{ p.counts.active }} active) · no LLM in the trial pipeline{% if p.supplements %} · {{ p.supplements.n_items }} supplements, {{ p.supplements.rows|length }} claims graded{% endif %}</div>
 {% if page == 'claims' %}
+  <nav class="toc">
     <a href="index.html">← Trials &amp; readouts</a>
+    <a href="index.html#tab-supplements">Supplements</a>
     <a href="#ledger">Claims ledger</a>
     <a href="#speculative">Speculative</a>
     <a href="#followup">Follow-up links</a>
-{% else %}
-    <a href="#summary">What to act on</a>
-    <a href="#next">Next readout</a>
-    <a href="#changes">Changes</a>
-    <a href="#board">Pipeline</a>
-    <a href="#rules">How this is selected</a>
-    <a href="claims.html" class="toc-claims">Claims →</a>
-{% endif %}
   </nav>
+{% else %}
+  <nav class="tabs" role="tablist" aria-label="Sections">
+    <a href="#tab-overview" role="tab">What to act on</a>
+    <a href="#tab-pipeline" role="tab">Pipeline</a>
+    <a href="#tab-changes" role="tab">Changes</a>
+{% if p.supplements %}    <a href="#tab-supplements" role="tab">Supplements</a>
+{% endif %}    <a href="#tab-method" role="tab">Method &amp; sources</a>
+    <a href="claims.html" class="toc-claims">Claims →</a>
+  </nav>
+{% endif %}
 </header>
 
 {% if page == 'claims' %}
@@ -53,6 +56,7 @@
 
 {% else %}
 {% set sm = p.summary %}
+<div class="panel" id="tab-overview" role="tabpanel">
 <section id="summary" class="summary">
   <h2>What to act on</h2>
   <p class="lede">Picked by fixed rules over registry data, not by judgment. A reading list, not medical advice: "read now" means results exist to read, not that anything works.</p>
@@ -93,6 +97,9 @@
   {% endif %}
 </section>
 
+</div>
+
+<div class="panel" id="tab-changes" role="tabpanel">
 <section id="changes">
   <h2>Registry changes</h2>
   <p class="lede">Found by comparing each day's registry snapshot with the last: new trials, status changes, phase moves, posted results and moved completion dates.</p>
@@ -106,10 +113,15 @@
   {% endif %}
 </section>
 
+</div>
+
+<div class="panel" id="tab-pipeline" role="tabpanel">
 <section id="board">
   <h2>Pipeline</h2>
   <p class="lede">Every tracked program and its registered trials, active first. Flags come straight from registry fields: <span class="flag on">R</span> randomized, <span class="flag on">B</span> blinded, <span class="flag">1-arm</span> single arm, and enrollment <em>n</em>. Device trials show their FDA stage (early feasibility, feasibility, pivotal) instead of a drug phase. <span class="overdue">overdue</span> marks a trial still listed as active after its registered completion date. A missing flag means the registry does not say so.</p>
+  <div class="chips" id="lanes" hidden><button type="button" data-lane="" aria-pressed="true">All lanes</button>{% for lane in p.board if lane.rows %}<button type="button" data-lane="{{ lane.label }}" aria-pressed="false">{{ lane.label }} <span class="note">{{ lane.rows|length }}</span></button>{% endfor %}</div>
   {% for lane in p.board if lane.rows %}
+  <div class="lane-grp" data-lane="{{ lane.label }}">
   <h3 class="lane">{{ lane.label }}</h3>
   {% for r in lane.rows %}
   <details class="prog" {% if r.n_active %}open{% endif %} id="{{ r.id }}">
@@ -135,8 +147,51 @@
     {% endif %}
   </details>
   {% endfor %}
+  </div>
   {% endfor %}
 </section>
+</div>
+{% if p.supplements %}{% set su = p.supplements %}
+
+<div class="panel" id="tab-supplements" role="tabpanel">
+<section id="supplements">
+  <h2>Supplements: claims, proof and cautions</h2>
+  <p class="lede">{{ su.n_items }} supplements and {{ su.rows|length }} claims, checked {{ su.checked }}. Each claim is graded on its own, because a product can work for one purpose and not another. Unlike the trial board, this table is a fixed review, not refreshed on a schedule. General information, not medical advice: ask a pharmacist or doctor before combining any of these with a medicine.</p>
+  <div class="tbl-wrap"><table class="legend">
+    <tr><td><span class="v Supported">Supported</span></td><td>Replicated human trials show a meaningful effect for this claim</td></tr>
+    <tr><td><span class="v Partial">Partial</span></td><td>Real effect, but small, or limited to a subgroup or narrower claim</td></tr>
+    <tr><td><span class="v Weak">Weak</span></td><td>Few, small, short, inconsistent or low-quality human trials</td></tr>
+    <tr><td><span class="v Unsupported">Unsupported</span></td><td>Little or no human trial evidence</td></tr>
+    <tr><td><span class="v Contradicted">Contradicted</span></td><td>Adequately powered trials found no benefit, or harm</td></tr>
+  </table></div>
+  <div id="s-tools" class="chips">
+    <input id="s-q" type="search" placeholder="Search item, claim or caution" aria-label="Search supplements">
+    <select id="s-g" aria-label="Group"><option value="">All groups</option>{% for g in su.groups %}<option>{{ g }}</option>{% endfor %}</select>
+    {% for v in su.verdicts %}<button type="button" class="v {{ v }}" data-v="{{ v }}" aria-pressed="false">{{ v }} {{ su.counts[v] }}</button>{% endfor %}
+    <span id="s-n" class="note" aria-live="polite"></span>
+  </div>
+  <p class="note">Click a column heading to sort. ✓✓ marks rows checked by a second reviewer.</p>
+  <div class="tbl-wrap s-wrap"><table id="s-t">
+    <thead><tr>{% for h in ["Item", "Claim", "Verdict", "Proof and size of effect", "Dose and who was studied", "Cautions", "Who paid", "Sources"] %}<th aria-sort="none"><button type="button">{{ h }}</button></th>{% endfor %}</tr></thead>
+    <tbody>
+    {% for r in su.rows %}<tr data-v="{{ r.verdict }}" data-g="{{ r.group }}"><td><b>{{ r.item }}</b></td><td>{{ r.claim }}</td><td data-s="{{ su.verdicts.index(r.verdict) }}"><span class="v {{ r.verdict }}">{{ r.verdict }}</span>{% if r.reviewed == 'yes' %} <span title="Checked by a second reviewer">✓✓</span>{% endif %}</td><td>{{ r.proof }}<p class="eff"><b>Size:</b> {{ r.effect }}</p></td><td>{{ r.dose }}<p class="eff"><b>Who:</b> {{ r.population }}</p></td><td>{{ r.cautions }}</td><td>{{ r.funding }}</td><td data-s="{{ r.sources|length }}"><details><summary>{{ r.sources|length }} source{{ 's' if r.sources|length != 1 }}</summary><ol>{% for s in r.sources %}<li><a href="{{ s.url }}">{{ s.title }}</a>{% if s.note %} <span class="note">({{ s.note }})</span>{% endif %}</li>{% endfor %}</ol></details></td></tr>
+    {% endfor %}
+    </tbody>
+  </table></div>
+  <h3>How this was made</h3>
+  <ul class="rules">
+    <li>Claude agents searched PubMed and official sources in December 2026 and graded each claim by fixed rules. No human expert has reviewed the grades. This is the one part of UPLIFT an LLM helped write; the trial board has none.</li>
+    <li>Most papers were read as abstracts, not in full. Each source shows how it was read.</li>
+    <li>Every PubMed citation was checked by script: the paper exists, its title matches, and no paper PubMed marks as retracted is used as support.</li>
+    <li>A second reviewer checked 53 of the 163 rows: every claim graded Supported or Contradicted, and 24 others chosen at random. Two verdicts changed, both from Contradicted to Weak.</li>
+    <li>Funding was often missing from abstracts and is then marked "not checked". Seven cited papers have published corrections the reviewer could not read.</li>
+    <li>US legal status of 7-OH (kratom) and psilocybin is changing; recheck after 9 December 2026.</li>
+  </ul>
+</section>
+</div>
+{% endif %}
+
+<div class="panel" id="tab-method" role="tabpanel">
 
 <section id="rules">
   <h2>How this is selected</h2>
@@ -162,6 +217,7 @@
   </table></div>
   <p>Trial data: <a href="https://clinicaltrials.gov/">ClinicalTrials.gov</a> (U.S. National Library of Medicine). A failed fetch keeps the last good copy and is flagged here.</p>
 </footer>
+{% if page != 'claims' %}</div>{% endif %}
 </main>
 {% if page != 'claims' %}
 <script>
@@ -180,6 +236,78 @@
     var months = (y - today.getUTCFullYear()) * 12 + (m - 1 - today.getUTCMonth());
     c.innerHTML = months <= 0 ? "<b>this month</b>" : "<b>" + months + "</b> month" + (months === 1 ? "" : "s");
   }
+})();
+</script>
+<script>
+/* Tabs. Without script every panel shows, one after another. Any #id link opens the
+   panel that holds it, so links to a program or to the rubric keep working. */
+(function () {
+  var panels = [].slice.call(document.querySelectorAll(".panel"));
+  var tabs = [].slice.call(document.querySelectorAll("nav.tabs a[href^='#tab-']"));
+  if (!panels.length) return;
+  document.body.classList.add("js-tabs");
+  function open(hash, scroll) {
+    var el = hash && document.getElementById(hash.slice(1));
+    var panel = el && (el.classList.contains("panel") ? el : el.closest(".panel"));
+    if (!panel) panel = panels[0];
+    panels.forEach(function (p) { p.hidden = p !== panel; });
+    tabs.forEach(function (t) { t.setAttribute("aria-selected", t.getAttribute("href") === "#" + panel.id); });
+    if (el && el !== panel) {
+      if (el.tagName === "DETAILS") el.open = true;
+      el.scrollIntoView();
+    } else if (scroll) {
+      document.querySelector("nav.tabs").scrollIntoView();
+    }
+  }
+  window.addEventListener("hashchange", function () { open(location.hash, true); });
+  open(location.hash, false);
+
+  /* Lane filter on the pipeline. */
+  var lanes = document.getElementById("lanes");
+  if (lanes) {
+    lanes.hidden = false;
+    var bs = [].slice.call(lanes.querySelectorAll("button"));
+    bs.forEach(function (b) {
+      b.onclick = function () {
+        bs.forEach(function (x) { x.setAttribute("aria-pressed", x === b); });
+        document.querySelectorAll(".lane-grp").forEach(function (g) {
+          g.hidden = !!b.dataset.lane && g.dataset.lane !== b.dataset.lane;
+        });
+      };
+    });
+  }
+
+  /* Supplements: search, group, verdict filters and column sort. */
+  var t = document.getElementById("s-t");
+  if (!t) return;
+  var body = t.tBodies[0], rows = [].slice.call(body.rows), on = {};
+  var q = document.getElementById("s-q"), g = document.getElementById("s-g");
+  var text = rows.map(function (r) { return r.textContent.toLowerCase(); });
+  function show() {
+    var any = Object.keys(on).some(function (k) { return on[k]; }), s = q.value.toLowerCase(), n = 0;
+    rows.forEach(function (r, i) {
+      var ok = (!any || !!on[r.dataset.v]) && (!g.value || r.dataset.g === g.value) && text[i].indexOf(s) >= 0;
+      r.hidden = !ok; n += ok;
+    });
+    document.getElementById("s-n").textContent = n + " of " + rows.length + " claims";
+  }
+  q.oninput = g.onchange = show;
+  document.querySelectorAll("#s-tools button.v").forEach(function (x) {
+    x.onclick = function () { on[x.dataset.v] = !on[x.dataset.v]; x.setAttribute("aria-pressed", !!on[x.dataset.v]); show(); };
+  });
+  var ths = [].slice.call(t.querySelectorAll("th"));
+  ths.forEach(function (th, c) {
+    th.firstChild.onclick = function () {
+      var d = th.getAttribute("aria-sort") === "ascending" ? -1 : 1;
+      ths.forEach(function (x) { x.setAttribute("aria-sort", "none"); });
+      th.setAttribute("aria-sort", d > 0 ? "ascending" : "descending");
+      rows.slice().sort(function (x, y) {
+        x = x.cells[c]; y = y.cells[c];
+        return d * (x.dataset.s ? x.dataset.s - y.dataset.s : x.textContent.localeCompare(y.textContent));
+      }).forEach(function (r) { body.appendChild(r); });
+    };
+  });
+  show();
 })();
 </script>
 {% endif %}

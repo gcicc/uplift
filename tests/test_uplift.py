@@ -261,3 +261,22 @@ def test_grade_rewards_plan_not_design():
     assert {c["key"]: c["points"] for c in grade.grade(late_ph3, today)["criteria"]}[
         "results"
     ] == 0
+
+
+def test_supplements_every_claim_has_a_source_and_known_verdict():
+    su = run.load_supplements()
+    assert su is not None and su["rows"]
+    assert all(r["sources"] for r in su["rows"])
+    assert sum(su["counts"].values()) == len(su["rows"])
+
+
+def test_supplements_without_source_fail(tmp_path, monkeypatch):
+    bad = tmp_path / "s.json"
+    bad.write_text(
+        '{"checked": "x", "verdicts": ["Weak"], "groups": [], '
+        '"rows": [{"id": "A01", "item": "X", "verdict": "Weak", "sources": []}]}',
+        encoding="utf-8",
+    )
+    monkeypatch.setattr(run, "SUPPLEMENTS", bad)
+    with pytest.raises(ValueError):
+        run.load_supplements()

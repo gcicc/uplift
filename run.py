@@ -21,6 +21,8 @@ from uplift.render import render
 
 ROOT = Path(__file__).resolve().parent
 CHANGES = ROOT / "data" / "changes.json"
+# Exported by 02-Maintain/natural-supplements/build.py; never edited here (SPEC K10).
+SUPPLEMENTS = ROOT / "data" / "supplements.json"
 CHANGES_KEEP = 1000
 UPCOMING_SHOWN = 8
 
@@ -321,7 +323,25 @@ def build_payload(today: date) -> dict:
         "changes": changes[:40],
         "aging_terms": ctgov.AGING_RE.pattern,
         "status": cache.status_report(),
+        "supplements": load_supplements(),
     }
+
+
+def load_supplements() -> dict | None:
+    """The supplement claims table (SPEC K10); every row must cite at least one source."""
+    if not SUPPLEMENTS.exists():
+        return None
+    data = json.loads(SUPPLEMENTS.read_text(encoding="utf-8"))
+    for r in data["rows"]:
+        if not r["sources"] or r["verdict"] not in data["verdicts"]:
+            raise ValueError(
+                f"supplements.json[{r['id']}]: no source or unknown verdict"
+            )
+    data["counts"] = {
+        v: sum(r["verdict"] == v for r in data["rows"]) for v in data["verdicts"]
+    }
+    data["n_items"] = len({r["item"] for r in data["rows"]})
+    return data
 
 
 def main() -> None:
