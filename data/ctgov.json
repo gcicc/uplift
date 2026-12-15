@@ -465,6 +465,65 @@
    "breath": [
     {
      "allocation": "RANDOMIZED",
+     "collaborators": [
+      "National Taiwan Normal University"
+     ],
+     "conditions": [
+      "Possible Sarcopenia",
+      "Sarcopenia"
+     ],
+     "enrollment": 60,
+     "enrollment_type": "ESTIMATED",
+     "first_submitted": "2026-12-04",
+     "has_protocol": false,
+     "has_results": false,
+     "has_sap": false,
+     "interventions": [
+      "Virtual Green Exercise Program"
+     ],
+     "keywords": [
+      "Virtual Green Exercise",
+      "Multicomponent Exercise",
+      "Nature Exposure",
+      "Older Adults",
+      "Handgrip Strength",
+      "Physical Functional Performance",
+      "Sleep Quality",
+      "Sarcopenia-Specific Quality of Life",
+      "SarQOL",
+      "Perceived Restorativeness",
+      "Musculoskeletal Symptoms",
+      "Healthy Aging",
+      "virtual exercise",
+      "digital intervention"
+     ],
+     "last_update": "2026-12-14",
+     "lead_sponsor": "Somatic Education Society of Taiwan",
+     "masking": "SINGLE",
+     "nct": "NCT07993453",
+     "official_title": "Effects of a Virtual Green Exercise Program on Health Outcomes in Community-Dwelling Older Adults With Possible Sarcopenia",
+     "phases": [
+      "NA"
+     ],
+     "primary_completion": "2027-06",
+     "primary_completion_type": "ESTIMATED",
+     "primary_outcome": "Change in Handgrip Strength",
+     "primary_outcomes": [
+      {
+       "description": "Handgrip strength will be measured in kilograms (kg) using a digital handgrip dynamometer (TAKEI T.K.K. 5401 GRIP-D). Measurements will be performed on the dominant hand in a standing position with the arm naturally extended alongside the body. Following one practice trial, two measurement trials will be conducted with a rest interval of at least 30 seconds. The highest value will be used for anal",
+       "measure": "Change in Handgrip Strength",
+       "timeFrame": "Baseline (Week 0) and post-intervention (Week 9)"
+      }
+     ],
+     "results_posted": null,
+     "start": "2027-01",
+     "start_type": "ESTIMATED",
+     "status": "NOT_YET_RECRUITING",
+     "study_type": "INTERVENTIONAL",
+     "title": "Effects of a Virtual Green Exercise Program on Health Outcomes in Community-Dwelling Older Adults With Possible Sarcopenia"
+    },
+    {
+     "allocation": "RANDOMIZED",
      "collaborators": [],
      "conditions": [
       "Older Adults (65 Years and Older)"
@@ -1958,53 +2017,6 @@
      ],
      "keywords": [
       "aging",
-      "whole body vibration",
-      "respiratory muscle training"
-     ],
-     "last_update": "2019-09-25",
-     "lead_sponsor": "Universidade Federal de Pernambuco",
-     "masking": "DOUBLE",
-     "nct": "NCT03689322",
-     "official_title": "Effects of Whole Body Vibration Associated With the Inspiratory Muscle Training Program on Inflammatory Markers, Body Composition, Muscle Strength and Thickness",
-     "phases": [
-      "NA"
-     ],
-     "primary_completion": "2019-05-30",
-     "primary_completion_type": "ACTUAL",
-     "primary_outcome": "Respiratory Muscle Strength and Resistance",
-     "primary_outcomes": [
-      {
-       "description": "Maximum Inspiratory and Expiratory Pressure will be evaluated through manovacuometer",
-       "measure": "Respiratory Muscle Strength and Resistance",
-       "timeFrame": "Change from Baseline respiratory muscle strength and resistance at 3 months"
-      }
-     ],
-     "results_posted": null,
-     "start": "2018-10-01",
-     "start_type": "ACTUAL",
-     "status": "COMPLETED",
-     "study_type": "INTERVENTIONAL",
-     "title": "Effects of WBV Associated With IMT on Inflammatory Markers, Body Composition, Muscle Strength and Thickness"
-    },
-    {
-     "allocation": "RANDOMIZED",
-     "collaborators": [],
-     "conditions": [
-      "Frail Elderly Syndrome"
-     ],
-     "enrollment": 42,
-     "enrollment_type": "ACTUAL",
-     "first_submitted": "2018-09-25",
-     "has_protocol": false,
-     "has_results": false,
-     "has_sap": false,
-     "interventions": [
-      "WBV + IMT",
-      "WBV + IMTsham",
-      "WBVsham + IMTsham"
-     ],
-     "keywords": [
-      "aging",
       "functional capacity",
       "muscle metabolism"
      ],
@@ -2032,6 +2044,53 @@
      "status": "COMPLETED",
      "study_type": "INTERVENTIONAL",
      "title": "Effects of WBV Associated With IMT on Functionality"
+    },
+    {
+     "allocation": "RANDOMIZED",
+     "collaborators": [],
+     "conditions": [
+      "Frail Elderly Syndrome"
+     ],
+     "enrollment": 42,
+     "enrollment_type": "ACTUAL",
+     "first_submitted": "2018-09-25",
+     "has_protocol": false,
+     "has_results": false,
+     "has_sap": false,
+     "interventions": [
+      "WBV + IMT",
+      "WBV + IMTsham",
+      "WBVsham + IMTsham"
+     ],
+     "keywords": [
+      "aging",
+      "whole body vibration",
+      "respiratory muscle training"
+     ],
+     "last_update": "2019-09-25",
+     "lead_sponsor": "Universidade Federal de Pernambuco",
+     "masking": "DOUBLE",
+     "nct": "NCT03689322",
+     "official_title": "Effects of Whole Body Vibration Associated With the Inspiratory Muscle Training Program on Inflammatory Markers, Body Composition, Muscle Strength and Thickness",
+     "phases": [
+      "NA"
+     ],
+     "primary_completion": "2019-05-30",
+     "primary_completion_type": "ACTUAL",
+     "primary_outcome": "Respiratory Muscle Strength and Resistance",
+     "primary_outcomes": [
+      {
+       "description": "Maximum Inspiratory and Expiratory Pressure will be evaluated through manovacuometer",
+       "measure": "Respiratory Muscle Strength and Resistance",
+       "timeFrame": "Change from Baseline respiratory muscle strength and resistance at 3 months"
+      }
+     ],
+     "results_posted": null,
+     "start": "2018-10-01",
+     "start_type": "ACTUAL",
+     "status": "COMPLETED",
+     "study_type": "INTERVENTIONAL",
+     "title": "Effects of WBV Associated With IMT on Inflammatory Markers, Body Composition, Muscle Strength and Thickness"
     },
     {
      "allocation": "RANDOMIZED",
@@ -3148,6 +3207,60 @@
     }
    ],
    "exercise": [
+    {
+     "allocation": "RANDOMIZED",
+     "collaborators": [],
+     "conditions": [
+      "Happiness",
+      "Social Interaction",
+      "Aging"
+     ],
+     "enrollment": 300,
+     "enrollment_type": "ESTIMATED",
+     "first_submitted": "2026-12-05",
+     "has_protocol": false,
+     "has_results": false,
+     "has_sap": false,
+     "interventions": [
+      "AI-Driven Group Social Exergaming",
+      "ML-Personalized Individual Exergaming",
+      "Usual Care and Gentle Stretching"
+     ],
+     "keywords": [
+      "Intrinsic Motivation",
+      "Randomized Controlled Trial",
+      "Happiness",
+      "Social Interaction",
+      "Machine Learning",
+      "Artificial Intelligence",
+      "Exergaming",
+      "Older Adults"
+     ],
+     "last_update": "2026-12-14",
+     "lead_sponsor": "Islamic Azad University, Sanandaj",
+     "masking": "SINGLE",
+     "nct": "NCT07992192",
+     "official_title": "Comparing AI-Driven Group Social Exergaming Versus Machine-Learning-Personalized Individual Exergaming for Perceived Happiness, Social Interaction, and Intrinsic Motivation in Older Adults: A Three-Arm Randomized Controlled Trial",
+     "phases": [
+      "NA"
+     ],
+     "primary_completion": "2027-03",
+     "primary_completion_type": "ESTIMATED",
+     "primary_outcome": "Change in Perceived Happiness",
+     "primary_outcomes": [
+      {
+       "description": "Change in Subjective Happiness Scale (SHS) score from baseline to week 8.",
+       "measure": "Change in Perceived Happiness",
+       "timeFrame": "Baseline, Week 4, Week 8, 4-Month Follow-up"
+      }
+     ],
+     "results_posted": null,
+     "start": "2026-12-20",
+     "start_type": "ESTIMATED",
+     "status": "NOT_YET_RECRUITING",
+     "study_type": "INTERVENTIONAL",
+     "title": "AI-Driven Social vs Individual Exergaming for Happiness and Social Interaction in Older Adults"
+    },
     {
      "allocation": "RANDOMIZED",
      "collaborators": [],
@@ -11630,46 +11743,6 @@
      "conditions": [
       "Aging"
      ],
-     "enrollment": 44,
-     "enrollment_type": null,
-     "first_submitted": "2004-12-08",
-     "has_protocol": false,
-     "has_results": false,
-     "has_sap": false,
-     "interventions": [
-      "Caloric Restriction (CR)"
-     ],
-     "keywords": [
-      "Longevity",
-      "Calorie restriction",
-      "Physical activity",
-      "Weight loss"
-     ],
-     "last_update": "2009-12-11",
-     "lead_sponsor": "National Institute on Aging (NIA)",
-     "masking": "SINGLE",
-     "nct": "NCT00099099",
-     "official_title": "Dietary Energy Restriction and Metabolic Aging in Humans",
-     "phases": [
-      "PHASE1"
-     ],
-     "primary_completion": "2004-12",
-     "primary_completion_type": "ACTUAL",
-     "primary_outcome": null,
-     "primary_outcomes": [],
-     "results_posted": null,
-     "start": "2002-03",
-     "start_type": null,
-     "status": "COMPLETED",
-     "study_type": "INTERVENTIONAL",
-     "title": "CALERIE (Tufts) - Comprehensive Assessment of Long-term Effects of Reducing Intake of Energy"
-    },
-    {
-     "allocation": "RANDOMIZED",
-     "collaborators": [],
-     "conditions": [
-      "Aging"
-     ],
      "enrollment": 48,
      "enrollment_type": null,
      "first_submitted": "2004-12-08",
@@ -11706,6 +11779,46 @@
      "status": "COMPLETED",
      "study_type": "INTERVENTIONAL",
      "title": "CALERIE (Washington University): Comprehensive Assessment of Long-term Effects of Reducing Intake of Energy"
+    },
+    {
+     "allocation": "RANDOMIZED",
+     "collaborators": [],
+     "conditions": [
+      "Aging"
+     ],
+     "enrollment": 44,
+     "enrollment_type": null,
+     "first_submitted": "2004-12-08",
+     "has_protocol": false,
+     "has_results": false,
+     "has_sap": false,
+     "interventions": [
+      "Caloric Restriction (CR)"
+     ],
+     "keywords": [
+      "Longevity",
+      "Calorie restriction",
+      "Physical activity",
+      "Weight loss"
+     ],
+     "last_update": "2009-12-11",
+     "lead_sponsor": "National Institute on Aging (NIA)",
+     "masking": "SINGLE",
+     "nct": "NCT00099099",
+     "official_title": "Dietary Energy Restriction and Metabolic Aging in Humans",
+     "phases": [
+      "PHASE1"
+     ],
+     "primary_completion": "2004-12",
+     "primary_completion_type": "ACTUAL",
+     "primary_outcome": null,
+     "primary_outcomes": [],
+     "results_posted": null,
+     "start": "2002-03",
+     "start_type": null,
+     "status": "COMPLETED",
+     "study_type": "INTERVENTIONAL",
+     "title": "CALERIE (Tufts) - Comprehensive Assessment of Long-term Effects of Reducing Intake of Energy"
     },
     {
      "allocation": "RANDOMIZED",
@@ -11753,6 +11866,84 @@
     }
    ],
    "fisetin": [
+    {
+     "allocation": "RANDOMIZED",
+     "collaborators": [],
+     "conditions": [
+      "Sleep Quality",
+      "Circadian Rhythm Disruption",
+      "Fatigue",
+      "Cellular Senescence",
+      "Cognitive",
+      "Metabolic",
+      "Shift Work-Related Sleep Disturbances"
+     ],
+     "enrollment": 60,
+     "enrollment_type": "ESTIMATED",
+     "first_submitted": "2026-12-04",
+     "has_protocol": false,
+     "has_results": false,
+     "has_sap": false,
+     "interventions": [
+      "Fisetin",
+      "Placebo"
+     ],
+     "keywords": [],
+     "last_update": "2026-12-14",
+     "lead_sponsor": "Huazhong University of Science and Technology",
+     "masking": "QUADRUPLE",
+     "nct": "NCT07991282",
+     "official_title": "Effects of Fisetin Supplementation on Sleep, Aging Biomarkers, and Metabolic Profiles in Shift-Working Healthcare Professionals: A Randomized, Double-Blind, Placebo-Controlled Trial",
+     "phases": [
+      "NA"
+     ],
+     "primary_completion": "2028-04-01",
+     "primary_completion_type": "ESTIMATED",
+     "primary_outcome": "Change in Pittsburgh Sleep Quality Index (PSQI) Score",
+     "primary_outcomes": [
+      {
+       "description": "Sleep quality will be assessed using the PSQI, a self-reported questionnaire consisting of seven components. The total score ranges from 0 to 21, with higher scores indicating poorer sleep quality. The change in total PSQI score from baseline to week 4 will be compared between the fisetin and placebo groups.",
+       "measure": "Change in Pittsburgh Sleep Quality Index (PSQI) Score",
+       "timeFrame": "Baseline and week 4"
+      },
+      {
+       "description": "Insomnia severity will be assessed using the ISI, a seven-item self-reported questionnaire. The total score ranges from 0 to 28, with higher scores indicating more severe insomnia symptoms. The change in total ISI score from baseline to week 4 will be compared between the fisetin and placebo groups.",
+       "measure": "Change in Insomnia Severity Index (ISI) Score",
+       "timeFrame": "Baseline and week 4"
+      },
+      {
+       "description": "Fatigue severity will be assessed using the FA questionnaire to evaluate participants' physical and mental fatigue. Higher scores indicate greater fatigue severity. Changes in FA scores from baseline to week 4 will be compared between the fisetin and placebo groups.",
+       "measure": "Change in Fatigue Assessment (FA) Score",
+       "timeFrame": "Baseline and week 4"
+      },
+      {
+       "description": "The impact of fatigue on daily functioning will be assessed using the FIS, which evaluates the physical, cognitive, and psychosocial effects of fatigue. The original 40-item scale has a total score ranging from 0 to 160, with higher scores indicating a greater impact of fatigue on daily functioning. Changes in FIS scores from baseline to week 4 will be compared between the fisetin and placebo grou",
+       "measure": "Change in Fatigue Impact Scale (FIS) Score",
+       "timeFrame": "Baseline and week 4"
+      },
+      {
+       "description": "Frailty status will be assessed using the FRAIL Scale, which consists of five components: fatigue, resistance, ambulation, illnesses, and loss of weight. The total score ranges from 0 to 5, with higher scores indicating greater frailty. Changes in FRAIL Scale scores from baseline to week 4 will be compared between the fisetin and placebo groups.",
+       "measure": "Change in FRAIL Scale Score",
+       "timeFrame": "Baseline and week 4"
+      },
+      {
+       "description": "Anxiety symptoms will be assessed using the GAD-7, a seven-item self-reported questionnaire. The total score ranges from 0 to 21, with higher scores indicating more severe anxiety symptoms. Changes in GAD-7 scores from baseline to week 4 will be compared between the fisetin and placebo groups.",
+       "measure": "Change in Generalized Anxiety Disorder-7 (GAD-7) Score",
+       "timeFrame": "Baseline and week 4"
+      },
+      {
+       "description": "Depressive symptoms will be assessed using the PHQ-9, a nine-item self-reported questionnaire. The total score ranges from 0 to 27, with higher scores indicating more severe depressive symptoms. Changes in PHQ-9 scores from baseline to week 4 will be compared between the fisetin and placebo groups.",
+       "measure": "Change in Patient Health Questionnaire-9 (PHQ-9) Score",
+       "timeFrame": "Baseline and week 4"
+      }
+     ],
+     "results_posted": null,
+     "start": "2027-04-01",
+     "start_type": "ESTIMATED",
+     "status": "NOT_YET_RECRUITING",
+     "study_type": "INTERVENTIONAL",
+     "title": "Fisetin Supplementation, Sleep, Aging Biomarkers, and Metabolic Profiles"
+    },
     {
      "allocation": "RANDOMIZED",
      "collaborators": [],
@@ -12655,82 +12846,6 @@
     {
      "allocation": "RANDOMIZED",
      "collaborators": [
-      "Novotech (Australia) Pty Limited",
-      "Linear Clinical Research"
-     ],
-     "conditions": [
-      "Healthy Volunteers"
-     ],
-     "enrollment": 40,
-     "enrollment_type": "ACTUAL",
-     "first_submitted": "2015-11-05",
-     "has_protocol": false,
-     "has_results": false,
-     "has_sap": false,
-     "interventions": [
-      "UE2343",
-      "Placebo",
-      "Placebo",
-      "UE2343",
-      "UE2343"
-     ],
-     "keywords": [
-      "Xanamem",
-      "emestedastat"
-     ],
-     "last_update": "2025-01-22",
-     "lead_sponsor": "Actinogen Medical",
-     "masking": "DOUBLE",
-     "nct": "NCT02616445",
-     "official_title": "A Phase I Double-Blind, Randomised, Placebo-Controlled, Multiple Ascending Dose Study to Assess the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of UE2343 in Healthy Subjects",
-     "phases": [
-      "PHASE1"
-     ],
-     "primary_completion": "2015-08",
-     "primary_completion_type": "ACTUAL",
-     "primary_outcome": "Assess Safety and Tolerability of UE2343 over 17 days including AEs, 12-lead ECGs, vital signs, Nerve conduction velocity, Labs.",
-     "primary_outcomes": [
-      {
-       "description": "",
-       "measure": "Assess Safety and Tolerability of UE2343 over 17 days including AEs, 12-lead ECGs, vital signs, Nerve conduction velocity, Labs.",
-       "timeFrame": "Up to Day 17"
-      },
-      {
-       "description": "",
-       "measure": "Assess the Pharmacokinetic (PK) Plasma Parameter Maximum Plasma Concentration (Cmax) of UE2343 after a single dose",
-       "timeFrame": "Day 1 and Day 8"
-      },
-      {
-       "description": "",
-       "measure": "Assess the Pharmacokinetic (PK) Plasma Parameter Time to Cmax (Tmax) of UE2343 after a single dose",
-       "timeFrame": "Day 1 and Day 8"
-      },
-      {
-       "description": "",
-       "measure": "Assess the Pharmacokinetic (PK) Plasma Parameter Area Under the Curve (AUC) of UE2343 after a single dose",
-       "timeFrame": "Day 1 and Day 8"
-      },
-      {
-       "description": "",
-       "measure": "Assess the Pharmacokinetic (PK) Plasma Parameter Terminal Elimination Half Life (t\u00bd) of UE2343 after a single dose",
-       "timeFrame": "Day 1 and Day 8"
-      },
-      {
-       "description": "",
-       "measure": "Assess PK Parameter Maximum Plasma Concentration (Cmax) of UE2343 in CSF",
-       "timeFrame": "Day 4"
-      }
-     ],
-     "results_posted": null,
-     "start": "2015-02",
-     "start_type": null,
-     "status": "COMPLETED",
-     "study_type": "INTERVENTIONAL",
-     "title": "Phase I MAD, Fed-Fasted, CSF Study of UE2343 in Healthy Subjects"
-    },
-    {
-     "allocation": "RANDOMIZED",
-     "collaborators": [
       "ICON plc"
      ],
      "conditions": [
@@ -12843,6 +12958,82 @@
      "status": "COMPLETED",
      "study_type": "INTERVENTIONAL",
      "title": "Xanamem\u2122 in Healthy Elderly Subjects"
+    },
+    {
+     "allocation": "RANDOMIZED",
+     "collaborators": [
+      "Novotech (Australia) Pty Limited",
+      "Linear Clinical Research"
+     ],
+     "conditions": [
+      "Healthy Volunteers"
+     ],
+     "enrollment": 40,
+     "enrollment_type": "ACTUAL",
+     "first_submitted": "2015-11-05",
+     "has_protocol": false,
+     "has_results": false,
+     "has_sap": false,
+     "interventions": [
+      "UE2343",
+      "Placebo",
+      "Placebo",
+      "UE2343",
+      "UE2343"
+     ],
+     "keywords": [
+      "Xanamem",
+      "emestedastat"
+     ],
+     "last_update": "2025-01-22",
+     "lead_sponsor": "Actinogen Medical",
+     "masking": "DOUBLE",
+     "nct": "NCT02616445",
+     "official_title": "A Phase I Double-Blind, Randomised, Placebo-Controlled, Multiple Ascending Dose Study to Assess the Safety, Tolerability, Pharmacokinetics and Pharmacodynamics of UE2343 in Healthy Subjects",
+     "phases": [
+      "PHASE1"
+     ],
+     "primary_completion": "2015-08",
+     "primary_completion_type": "ACTUAL",
+     "primary_outcome": "Assess Safety and Tolerability of UE2343 over 17 days including AEs, 12-lead ECGs, vital signs, Nerve conduction velocity, Labs.",
+     "primary_outcomes": [
+      {
+       "description": "",
+       "measure": "Assess Safety and Tolerability of UE2343 over 17 days including AEs, 12-lead ECGs, vital signs, Nerve conduction velocity, Labs.",
+       "timeFrame": "Up to Day 17"
+      },
+      {
+       "description": "",
+       "measure": "Assess the Pharmacokinetic (PK) Plasma Parameter Maximum Plasma Concentration (Cmax) of UE2343 after a single dose",
+       "timeFrame": "Day 1 and Day 8"
+      },
+      {
+       "description": "",
+       "measure": "Assess the Pharmacokinetic (PK) Plasma Parameter Time to Cmax (Tmax) of UE2343 after a single dose",
+       "timeFrame": "Day 1 and Day 8"
+      },
+      {
+       "description": "",
+       "measure": "Assess the Pharmacokinetic (PK) Plasma Parameter Area Under the Curve (AUC) of UE2343 after a single dose",
+       "timeFrame": "Day 1 and Day 8"
+      },
+      {
+       "description": "",
+       "measure": "Assess the Pharmacokinetic (PK) Plasma Parameter Terminal Elimination Half Life (t\u00bd) of UE2343 after a single dose",
+       "timeFrame": "Day 1 and Day 8"
+      },
+      {
+       "description": "",
+       "measure": "Assess PK Parameter Maximum Plasma Concentration (Cmax) of UE2343 in CSF",
+       "timeFrame": "Day 4"
+      }
+     ],
+     "results_posted": null,
+     "start": "2015-02",
+     "start_type": null,
+     "status": "COMPLETED",
+     "study_type": "INTERVENTIONAL",
+     "title": "Phase I MAD, Fed-Fasted, CSF Study of UE2343 in Healthy Subjects"
     },
     {
      "allocation": "RANDOMIZED",
@@ -12996,6 +13187,55 @@
     }
    ],
    "metformin": [
+    {
+     "allocation": "RANDOMIZED",
+     "collaborators": [
+      "Michael E. DeBakey VA Medical Center",
+      "Baylor College of Medicine"
+     ],
+     "conditions": [
+      "Frailty",
+      "Sarcopenic Obesity",
+      "Aging"
+     ],
+     "enrollment": 114,
+     "enrollment_type": "ACTUAL",
+     "first_submitted": "2020-01-02",
+     "has_protocol": true,
+     "has_results": true,
+     "has_sap": true,
+     "interventions": [
+      "Lifestyle therapy",
+      "Metformin Hydrochloride",
+      "Placebo",
+      "Healthy Lifestyle"
+     ],
+     "keywords": [],
+     "last_update": "2026-12-15",
+     "lead_sponsor": "VA Office of Research and Development",
+     "masking": "TRIPLE",
+     "nct": "NCT04221750",
+     "official_title": "Lifestyle Intervention Plus Metformin to Treat Frailty in Older Veterans With Obesity",
+     "phases": [
+      "PHASE3"
+     ],
+     "primary_completion": "2025-07-31",
+     "primary_completion_type": "ACTUAL",
+     "primary_outcome": "Change in the Modified Physical Performance Test (PPT)",
+     "primary_outcomes": [
+      {
+       "description": "The Physical Performance Test includes seven standardized tasks (walking 15.2 m \\[50 ft\\], putting on and removing a coat, picking up a penny, standing up from a chair, lifting a book, climbing one flight of stairs, and performing a progressive Romberg test) plus two additional tasks (going up and down four flights of stairs and making a 360-degree turn). The score for each task ranges from 0 to 4",
+       "measure": "Change in the Modified Physical Performance Test (PPT)",
+       "timeFrame": "6 months"
+      }
+     ],
+     "results_posted": "2026-09-14",
+     "start": "2021-05-14",
+     "start_type": "ACTUAL",
+     "status": "COMPLETED",
+     "study_type": "INTERVENTIONAL",
+     "title": "Diet and Exercise Plus Metformin to Treat Frailty in Obese Seniors"
+    },
     {
      "allocation": "NA",
      "collaborators": [],
@@ -13296,55 +13536,6 @@
      "status": "COMPLETED",
      "study_type": "INTERVENTIONAL",
      "title": "ELITE: Deep Profiling and Algorithmic Polytherapy to Map Individual Response in Healthy Aging"
-    },
-    {
-     "allocation": "RANDOMIZED",
-     "collaborators": [
-      "Michael E. DeBakey VA Medical Center",
-      "Baylor College of Medicine"
-     ],
-     "conditions": [
-      "Frailty",
-      "Sarcopenic Obesity",
-      "Aging"
-     ],
-     "enrollment": 114,
-     "enrollment_type": "ACTUAL",
-     "first_submitted": "2020-01-02",
-     "has_protocol": true,
-     "has_results": true,
-     "has_sap": true,
-     "interventions": [
-      "Lifestyle therapy",
-      "Metformin Hydrochloride",
-      "Placebo",
-      "Healthy Lifestyle"
-     ],
-     "keywords": [],
-     "last_update": "2026-09-14",
-     "lead_sponsor": "VA Office of Research and Development",
-     "masking": "TRIPLE",
-     "nct": "NCT04221750",
-     "official_title": "Lifestyle Intervention Plus Metformin to Treat Frailty in Older Veterans With Obesity",
-     "phases": [
-      "PHASE3"
-     ],
-     "primary_completion": "2025-07-31",
-     "primary_completion_type": "ACTUAL",
-     "primary_outcome": "Change in the Modified Physical Performance Test (PPT)",
-     "primary_outcomes": [
-      {
-       "description": "The Physical Performance Test includes seven standardized tasks (walking 15.2 m \\[50 ft\\], putting on and removing a coat, picking up a penny, standing up from a chair, lifting a book, climbing one flight of stairs, and performing a progressive Romberg test) plus two additional tasks (going up and down four flights of stairs and making a 360-degree turn). The score for each task ranges from 0 to 4",
-       "measure": "Change in the Modified Physical Performance Test (PPT)",
-       "timeFrame": "6 months"
-      }
-     ],
-     "results_posted": "2026-09-14",
-     "start": "2021-05-14",
-     "start_type": "ACTUAL",
-     "status": "COMPLETED",
-     "study_type": "INTERVENTIONAL",
-     "title": "Diet and Exercise Plus Metformin to Treat Frailty in Obese Seniors"
     },
     {
      "allocation": "RANDOMIZED",
@@ -14602,6 +14793,60 @@
      ],
      "conditions": [
       "Aging",
+      "MCI"
+     ],
+     "enrollment": 90,
+     "enrollment_type": "ESTIMATED",
+     "first_submitted": "2024-10-07",
+     "has_protocol": false,
+     "has_results": false,
+     "has_sap": false,
+     "interventions": [
+      "MediTrain",
+      "Worder",
+      "noninvasive neurostimulation device",
+      "wrist worn multi-sensor watches"
+     ],
+     "keywords": [
+      "healthy aging",
+      "cognitive decline",
+      "prevention",
+      "brain stimulation",
+      "attention",
+      "memory"
+     ],
+     "last_update": "2026-08-24",
+     "lead_sponsor": "University of California, San Francisco",
+     "masking": "TRIPLE",
+     "nct": "NCT06633952",
+     "official_title": "Accelerating Cognitive Gains From Digital Meditation With Noninvasive Brain Stimulation: A Pilot Study in MCI",
+     "phases": [
+      "NA"
+     ],
+     "primary_completion": "2026-08-31",
+     "primary_completion_type": "ESTIMATED",
+     "primary_outcome": "Mean change on the Continuous Performance Task (CPT) over time",
+     "primary_outcomes": [
+      {
+       "description": "The CPT is a 23-minute task, where participants are instructed to respond to target stimuli (squares at the top of the screen) and withhold responses to non-target stimuli (squares at the bottom of the screen). Performance will be quantified as: (1) mean reaction times, (2) standard deviation of reaction times (RTV), and (3) d-prime (comparing correct target detections or 'hits' to incorrect non-t",
+       "measure": "Mean change on the Continuous Performance Task (CPT) over time",
+       "timeFrame": "baseline and immediate follow-up"
+      }
+     ],
+     "results_posted": null,
+     "start": "2024-08-31",
+     "start_type": "ACTUAL",
+     "status": "ACTIVE_NOT_RECRUITING",
+     "study_type": "INTERVENTIONAL",
+     "title": "Accelerating Cognitive Gains From Digital Inverventions With Noninvasive Brain Stimulation"
+    },
+    {
+     "allocation": "RANDOMIZED",
+     "collaborators": [
+      "National Institute on Aging (NIA)"
+     ],
+     "conditions": [
+      "Aging",
       "MCI",
       "Cognitive Decline"
      ],
@@ -14652,60 +14897,6 @@
      "status": "RECRUITING",
      "study_type": "INTERVENTIONAL",
      "title": "Enhancing Attention and Wellbeing Using Digital Therapeutics"
-    },
-    {
-     "allocation": "RANDOMIZED",
-     "collaborators": [
-      "National Institute on Aging (NIA)"
-     ],
-     "conditions": [
-      "Aging",
-      "MCI"
-     ],
-     "enrollment": 90,
-     "enrollment_type": "ESTIMATED",
-     "first_submitted": "2024-10-07",
-     "has_protocol": false,
-     "has_results": false,
-     "has_sap": false,
-     "interventions": [
-      "MediTrain",
-      "Worder",
-      "noninvasive neurostimulation device",
-      "wrist worn multi-sensor watches"
-     ],
-     "keywords": [
-      "healthy aging",
-      "cognitive decline",
-      "prevention",
-      "brain stimulation",
-      "attention",
-      "memory"
-     ],
-     "last_update": "2026-08-24",
-     "lead_sponsor": "University of California, San Francisco",
-     "masking": "TRIPLE",
-     "nct": "NCT06633952",
-     "official_title": "Accelerating Cognitive Gains From Digital Meditation With Noninvasive Brain Stimulation: A Pilot Study in MCI",
-     "phases": [
-      "NA"
-     ],
-     "primary_completion": "2026-08-31",
-     "primary_completion_type": "ESTIMATED",
-     "primary_outcome": "Mean change on the Continuous Performance Task (CPT) over time",
-     "primary_outcomes": [
-      {
-       "description": "The CPT is a 23-minute task, where participants are instructed to respond to target stimuli (squares at the top of the screen) and withhold responses to non-target stimuli (squares at the bottom of the screen). Performance will be quantified as: (1) mean reaction times, (2) standard deviation of reaction times (RTV), and (3) d-prime (comparing correct target detections or 'hits' to incorrect non-t",
-       "measure": "Mean change on the Continuous Performance Task (CPT) over time",
-       "timeFrame": "baseline and immediate follow-up"
-      }
-     ],
-     "results_posted": null,
-     "start": "2024-08-31",
-     "start_type": "ACTUAL",
-     "status": "ACTIVE_NOT_RECRUITING",
-     "study_type": "INTERVENTIONAL",
-     "title": "Accelerating Cognitive Gains From Digital Inverventions With Noninvasive Brain Stimulation"
     },
     {
      "allocation": "RANDOMIZED",
@@ -16501,62 +16692,6 @@
      "collaborators": [],
      "conditions": [
       "Exercise Training",
-      "Neurocognitive Function",
-      "Aging"
-     ],
-     "enrollment": 120,
-     "enrollment_type": "ESTIMATED",
-     "first_submitted": "2021-09-26",
-     "has_protocol": false,
-     "has_results": false,
-     "has_sap": false,
-     "interventions": [
-      "Integrated Intervention Group (IIG)",
-      "Control Group"
-     ],
-     "keywords": [
-      "physical fitness",
-      "meditation",
-      "social interaction",
-      "Apolipoprotein E",
-      "aging",
-      "event-related potential"
-     ],
-     "last_update": "2023-11-27",
-     "lead_sponsor": "National Taiwan Normal University",
-     "masking": "SINGLE",
-     "nct": "NCT05101174",
-     "official_title": "Effects of an Integrated Intervention Program on Neurocognition in Late-Middle-Aged and Older Adults Relative to ApoE Genotypes: An ERP Study",
-     "phases": [
-      "NA"
-     ],
-     "primary_completion": "2025-03",
-     "primary_completion_type": "ESTIMATED",
-     "primary_outcome": "Inhibition: Changes in Stroop test performance",
-     "primary_outcomes": [
-      {
-       "description": "The computerized Stroop test is administrated to assess participants' inhibitory function, and the changes in Stroop test performance from baseline to end of the intervention (i.e., month 6) will be examined.",
-       "measure": "Inhibition: Changes in Stroop test performance",
-       "timeFrame": "30 minutes each at the baseline and at month 6"
-      },
-      {
-       "description": "The neuroelectrical activities during the computerized cognitive tasks is recorded and analyzed using the Neuroscan system. Changes in the neuroelectrical activities from baseline to end of the intervention (i.e., month 6) will be examined.",
-       "measure": "Changes in neuroelectrical activities",
-       "timeFrame": "60 minutes each at baseline and at month 6"
-      }
-     ],
-     "results_posted": null,
-     "start": "2022-04-11",
-     "start_type": "ACTUAL",
-     "status": "UNKNOWN",
-     "study_type": "INTERVENTIONAL",
-     "title": "Exercise and Neurocognition in Adults Relative to ApoE Genotype"
-    },
-    {
-     "allocation": "RANDOMIZED",
-     "collaborators": [],
-     "conditions": [
-      "Exercise Training",
       "Executive Function",
       "Aging"
      ],
@@ -16613,6 +16748,62 @@
      "status": "UNKNOWN",
      "study_type": "INTERVENTIONAL",
      "title": "Multi-Domain Exercise and Memory in Adults Relative to ApoE Genotype: A fMRI Study"
+    },
+    {
+     "allocation": "RANDOMIZED",
+     "collaborators": [],
+     "conditions": [
+      "Exercise Training",
+      "Neurocognitive Function",
+      "Aging"
+     ],
+     "enrollment": 120,
+     "enrollment_type": "ESTIMATED",
+     "first_submitted": "2021-09-26",
+     "has_protocol": false,
+     "has_results": false,
+     "has_sap": false,
+     "interventions": [
+      "Integrated Intervention Group (IIG)",
+      "Control Group"
+     ],
+     "keywords": [
+      "physical fitness",
+      "meditation",
+      "social interaction",
+      "Apolipoprotein E",
+      "aging",
+      "event-related potential"
+     ],
+     "last_update": "2023-11-27",
+     "lead_sponsor": "National Taiwan Normal University",
+     "masking": "SINGLE",
+     "nct": "NCT05101174",
+     "official_title": "Effects of an Integrated Intervention Program on Neurocognition in Late-Middle-Aged and Older Adults Relative to ApoE Genotypes: An ERP Study",
+     "phases": [
+      "NA"
+     ],
+     "primary_completion": "2025-03",
+     "primary_completion_type": "ESTIMATED",
+     "primary_outcome": "Inhibition: Changes in Stroop test performance",
+     "primary_outcomes": [
+      {
+       "description": "The computerized Stroop test is administrated to assess participants' inhibitory function, and the changes in Stroop test performance from baseline to end of the intervention (i.e., month 6) will be examined.",
+       "measure": "Inhibition: Changes in Stroop test performance",
+       "timeFrame": "30 minutes each at the baseline and at month 6"
+      },
+      {
+       "description": "The neuroelectrical activities during the computerized cognitive tasks is recorded and analyzed using the Neuroscan system. Changes in the neuroelectrical activities from baseline to end of the intervention (i.e., month 6) will be examined.",
+       "measure": "Changes in neuroelectrical activities",
+       "timeFrame": "60 minutes each at baseline and at month 6"
+      }
+     ],
+     "results_posted": null,
+     "start": "2022-04-11",
+     "start_type": "ACTUAL",
+     "status": "UNKNOWN",
+     "study_type": "INTERVENTIONAL",
+     "title": "Exercise and Neurocognition in Adults Relative to ApoE Genotype"
     },
     {
      "allocation": "RANDOMIZED",
@@ -18208,7 +18399,7 @@
       "In-person multicomponent exercise"
      ],
      "keywords": [],
-     "last_update": "2026-10-14",
+     "last_update": "2026-12-15",
      "lead_sponsor": "Yu Wang",
      "masking": "SINGLE",
      "nct": "NCT07670208",
@@ -21761,6 +21952,51 @@
     },
     {
      "allocation": "RANDOMIZED",
+     "collaborators": [],
+     "conditions": [
+      "Aging"
+     ],
+     "enrollment": 10,
+     "enrollment_type": "ESTIMATED",
+     "first_submitted": "2022-01-19",
+     "has_protocol": false,
+     "has_results": false,
+     "has_sap": false,
+     "interventions": [
+      "Sirolimus"
+     ],
+     "keywords": [
+      "aging",
+      "sirolimus",
+      "prevention"
+     ],
+     "last_update": "2026-06-25",
+     "lead_sponsor": "Irina Timofte",
+     "masking": "NONE",
+     "nct": "NCT05237687",
+     "official_title": "Sirolimus in Older Adults- Randomized Trial Assessing the Improvement in Phenotypic/Functional Biomarkers of Aging",
+     "phases": [
+      "PHASE2"
+     ],
+     "primary_completion": "2027-11",
+     "primary_completion_type": "ESTIMATED",
+     "primary_outcome": "Phenotypic/functional biomarkers of aging",
+     "primary_outcomes": [
+      {
+       "description": "Phenotypic biomarkers of aging will be measured by SASP (senescence-associated secretory phenotype) index score at 1 year follow-up when compared to elderly patients not receiving sirolimus.",
+       "measure": "Phenotypic/functional biomarkers of aging",
+       "timeFrame": "1 year"
+      }
+     ],
+     "results_posted": null,
+     "start": "2026-03-31",
+     "start_type": "ACTUAL",
+     "status": "RECRUITING",
+     "study_type": "INTERVENTIONAL",
+     "title": "The Role of Sirolimus in Preventing Functional Decline in Older Adults"
+    },
+    {
+     "allocation": "RANDOMIZED",
      "collaborators": [
       "University of Maryland, Baltimore",
       "National Institute on Aging (NIA)"
@@ -21882,51 +22118,6 @@
      "status": "RECRUITING",
      "study_type": "INTERVENTIONAL",
      "title": "MTOR Inhibitors in Older Adults"
-    },
-    {
-     "allocation": "RANDOMIZED",
-     "collaborators": [],
-     "conditions": [
-      "Aging"
-     ],
-     "enrollment": 10,
-     "enrollment_type": "ESTIMATED",
-     "first_submitted": "2022-01-19",
-     "has_protocol": false,
-     "has_results": false,
-     "has_sap": false,
-     "interventions": [
-      "Sirolimus"
-     ],
-     "keywords": [
-      "aging",
-      "sirolimus",
-      "prevention"
-     ],
-     "last_update": "2026-06-25",
-     "lead_sponsor": "Irina Timofte",
-     "masking": "NONE",
-     "nct": "NCT05237687",
-     "official_title": "Sirolimus in Older Adults- Randomized Trial Assessing the Improvement in Phenotypic/Functional Biomarkers of Aging",
-     "phases": [
-      "PHASE2"
-     ],
-     "primary_completion": "2027-11",
-     "primary_completion_type": "ESTIMATED",
-     "primary_outcome": "Phenotypic/functional biomarkers of aging",
-     "primary_outcomes": [
-      {
-       "description": "Phenotypic biomarkers of aging will be measured by SASP (senescence-associated secretory phenotype) index score at 1 year follow-up when compared to elderly patients not receiving sirolimus.",
-       "measure": "Phenotypic/functional biomarkers of aging",
-       "timeFrame": "1 year"
-      }
-     ],
-     "results_posted": null,
-     "start": "2026-03-31",
-     "start_type": "ACTUAL",
-     "status": "RECRUITING",
-     "study_type": "INTERVENTIONAL",
-     "title": "The Role of Sirolimus in Preventing Functional Decline in Older Adults"
     },
     {
      "allocation": "RANDOMIZED",
@@ -22662,6 +22853,61 @@
     }
    ],
    "neuralink": [
+    {
+     "allocation": "NA",
+     "collaborators": [],
+     "conditions": [
+      "Amyotrophic Lateral Sclerosis"
+     ],
+     "enrollment": 20,
+     "enrollment_type": "ESTIMATED",
+     "first_submitted": "2026-11-19",
+     "has_protocol": false,
+     "has_results": false,
+     "has_sap": false,
+     "interventions": [
+      "N1 Implant",
+      "R1 Robot"
+     ],
+     "keywords": [
+      "BCI",
+      "brain computer interface",
+      "ALS",
+      "tetraplegia",
+      "tetraparesis",
+      "tetraplegic",
+      "paralysis"
+     ],
+     "last_update": "2026-12-15",
+     "lead_sponsor": "Neuralink Corp",
+     "masking": "NONE",
+     "nct": "NCT07990801",
+     "official_title": "LINK Pivotal Study: Safety and Effectiveness of the Neuralink N1 Brain-Computer Interface for Neural Control of External Devices",
+     "phases": [
+      "NA"
+     ],
+     "primary_completion": "2028-12",
+     "primary_completion_type": "ESTIMATED",
+     "primary_outcome": "Primary Safety: Serious adverse device effects (SADEs)",
+     "primary_outcomes": [
+      {
+       "description": "",
+       "measure": "Primary Safety: Serious adverse device effects (SADEs)",
+       "timeFrame": "From surgical implantation day (\"Day 0\") through the 90-day follow-up visit."
+      },
+      {
+       "description": "Metrics will be collected for various motor primitives (e.g., clicking, scrolling, typing, click-and-drag) to evaluate performance.",
+       "measure": "Primary Effectiveness: Quantitative metrics will be extracted from a customized Digital Assessment Interface simulating digital activities of daily living.",
+       "timeFrame": "From surgical implantation day (\"Day 0\") through the 90-day follow-up visit."
+      }
+     ],
+     "results_posted": null,
+     "start": "2026-11",
+     "start_type": "ESTIMATED",
+     "status": "RECRUITING",
+     "study_type": "INTERVENTIONAL",
+     "title": "Safety and Effectiveness of the Neuralink N1 Brain-Computer Interface for Neural Control of External Devices"
+    },
     {
      "allocation": "NA",
      "collaborators": [],
@@ -23579,6 +23825,84 @@
     }
    ],
    "sleep": [
+    {
+     "allocation": "RANDOMIZED",
+     "collaborators": [],
+     "conditions": [
+      "Sleep Quality",
+      "Circadian Rhythm Disruption",
+      "Fatigue",
+      "Cellular Senescence",
+      "Cognitive",
+      "Metabolic",
+      "Shift Work-Related Sleep Disturbances"
+     ],
+     "enrollment": 60,
+     "enrollment_type": "ESTIMATED",
+     "first_submitted": "2026-12-04",
+     "has_protocol": false,
+     "has_results": false,
+     "has_sap": false,
+     "interventions": [
+      "Fisetin",
+      "Placebo"
+     ],
+     "keywords": [],
+     "last_update": "2026-12-14",
+     "lead_sponsor": "Huazhong University of Science and Technology",
+     "masking": "QUADRUPLE",
+     "nct": "NCT07991282",
+     "official_title": "Effects of Fisetin Supplementation on Sleep, Aging Biomarkers, and Metabolic Profiles in Shift-Working Healthcare Professionals: A Randomized, Double-Blind, Placebo-Controlled Trial",
+     "phases": [
+      "NA"
+     ],
+     "primary_completion": "2028-04-01",
+     "primary_completion_type": "ESTIMATED",
+     "primary_outcome": "Change in Pittsburgh Sleep Quality Index (PSQI) Score",
+     "primary_outcomes": [
+      {
+       "description": "Sleep quality will be assessed using the PSQI, a self-reported questionnaire consisting of seven components. The total score ranges from 0 to 21, with higher scores indicating poorer sleep quality. The change in total PSQI score from baseline to week 4 will be compared between the fisetin and placebo groups.",
+       "measure": "Change in Pittsburgh Sleep Quality Index (PSQI) Score",
+       "timeFrame": "Baseline and week 4"
+      },
+      {
+       "description": "Insomnia severity will be assessed using the ISI, a seven-item self-reported questionnaire. The total score ranges from 0 to 28, with higher scores indicating more severe insomnia symptoms. The change in total ISI score from baseline to week 4 will be compared between the fisetin and placebo groups.",
+       "measure": "Change in Insomnia Severity Index (ISI) Score",
+       "timeFrame": "Baseline and week 4"
+      },
+      {
+       "description": "Fatigue severity will be assessed using the FA questionnaire to evaluate participants' physical and mental fatigue. Higher scores indicate greater fatigue severity. Changes in FA scores from baseline to week 4 will be compared between the fisetin and placebo groups.",
+       "measure": "Change in Fatigue Assessment (FA) Score",
+       "timeFrame": "Baseline and week 4"
+      },
+      {
+       "description": "The impact of fatigue on daily functioning will be assessed using the FIS, which evaluates the physical, cognitive, and psychosocial effects of fatigue. The original 40-item scale has a total score ranging from 0 to 160, with higher scores indicating a greater impact of fatigue on daily functioning. Changes in FIS scores from baseline to week 4 will be compared between the fisetin and placebo grou",
+       "measure": "Change in Fatigue Impact Scale (FIS) Score",
+       "timeFrame": "Baseline and week 4"
+      },
+      {
+       "description": "Frailty status will be assessed using the FRAIL Scale, which consists of five components: fatigue, resistance, ambulation, illnesses, and loss of weight. The total score ranges from 0 to 5, with higher scores indicating greater frailty. Changes in FRAIL Scale scores from baseline to week 4 will be compared between the fisetin and placebo groups.",
+       "measure": "Change in FRAIL Scale Score",
+       "timeFrame": "Baseline and week 4"
+      },
+      {
+       "description": "Anxiety symptoms will be assessed using the GAD-7, a seven-item self-reported questionnaire. The total score ranges from 0 to 21, with higher scores indicating more severe anxiety symptoms. Changes in GAD-7 scores from baseline to week 4 will be compared between the fisetin and placebo groups.",
+       "measure": "Change in Generalized Anxiety Disorder-7 (GAD-7) Score",
+       "timeFrame": "Baseline and week 4"
+      },
+      {
+       "description": "Depressive symptoms will be assessed using the PHQ-9, a nine-item self-reported questionnaire. The total score ranges from 0 to 27, with higher scores indicating more severe depressive symptoms. Changes in PHQ-9 scores from baseline to week 4 will be compared between the fisetin and placebo groups.",
+       "measure": "Change in Patient Health Questionnaire-9 (PHQ-9) Score",
+       "timeFrame": "Baseline and week 4"
+      }
+     ],
+     "results_posted": null,
+     "start": "2027-04-01",
+     "start_type": "ESTIMATED",
+     "status": "NOT_YET_RECRUITING",
+     "study_type": "INTERVENTIONAL",
+     "title": "Fisetin Supplementation, Sleep, Aging Biomarkers, and Metabolic Profiles"
+    },
     {
      "allocation": "RANDOMIZED",
      "collaborators": [],
@@ -24518,6 +24842,55 @@
      "collaborators": [],
      "conditions": [
       "Neurologic Disorder",
+      "ALS",
+      "Motor Neuron Disease"
+     ],
+     "enrollment": 1,
+     "enrollment_type": "ACTUAL",
+     "first_submitted": "2026-01-26",
+     "has_protocol": false,
+     "has_results": false,
+     "has_sap": false,
+     "interventions": [
+      "Stentrode"
+     ],
+     "keywords": [
+      "ALS",
+      "BCI",
+      "Brain computer interface",
+      "MND",
+      "Motor Neuron Disease"
+     ],
+     "last_update": "2026-11-06",
+     "lead_sponsor": "Synchron, Inc.",
+     "masking": "NONE",
+     "nct": "NCT07446114",
+     "official_title": "Functional Outcomes and Control Using Synchron BCI - Canada",
+     "phases": [
+      "NA"
+     ],
+     "primary_completion": "2026-09-25",
+     "primary_completion_type": "ACTUAL",
+     "primary_outcome": "Device-related serious adverse events resulting in death or permanently increased disability up to 90 days after implant.",
+     "primary_outcomes": [
+      {
+       "description": "",
+       "measure": "Device-related serious adverse events resulting in death or permanently increased disability up to 90 days after implant.",
+       "timeFrame": "3 Months"
+      }
+     ],
+     "results_posted": null,
+     "start": "2026-03-18",
+     "start_type": "ACTUAL",
+     "status": "TERMINATED",
+     "study_type": "INTERVENTIONAL",
+     "title": "Functional Outcomes and Control Using Synchron BCI - Canada"
+    },
+    {
+     "allocation": "NA",
+     "collaborators": [],
+     "conditions": [
+      "Neurologic Disorder",
       "Neurologic Diseases",
       "MND (Motor Neurone DIsease)",
       "Motor Neuron Disease",
@@ -24566,55 +24939,6 @@
      "status": "ACTIVE_NOT_RECRUITING",
      "study_type": "INTERVENTIONAL",
      "title": "Functional Outcomes and Control Using Synchron BCI - Australia"
-    },
-    {
-     "allocation": "NA",
-     "collaborators": [],
-     "conditions": [
-      "Neurologic Disorder",
-      "ALS",
-      "Motor Neuron Disease"
-     ],
-     "enrollment": 1,
-     "enrollment_type": "ACTUAL",
-     "first_submitted": "2026-01-26",
-     "has_protocol": false,
-     "has_results": false,
-     "has_sap": false,
-     "interventions": [
-      "Stentrode"
-     ],
-     "keywords": [
-      "ALS",
-      "BCI",
-      "Brain computer interface",
-      "MND",
-      "Motor Neuron Disease"
-     ],
-     "last_update": "2026-11-06",
-     "lead_sponsor": "Synchron, Inc.",
-     "masking": "NONE",
-     "nct": "NCT07446114",
-     "official_title": "Functional Outcomes and Control Using Synchron BCI - Canada",
-     "phases": [
-      "NA"
-     ],
-     "primary_completion": "2026-09-25",
-     "primary_completion_type": "ACTUAL",
-     "primary_outcome": "Device-related serious adverse events resulting in death or permanently increased disability up to 90 days after implant.",
-     "primary_outcomes": [
-      {
-       "description": "",
-       "measure": "Device-related serious adverse events resulting in death or permanently increased disability up to 90 days after implant.",
-       "timeFrame": "3 Months"
-      }
-     ],
-     "results_posted": null,
-     "start": "2026-03-18",
-     "start_type": "ACTUAL",
-     "status": "TERMINATED",
-     "study_type": "INTERVENTIONAL",
-     "title": "Functional Outcomes and Control Using Synchron BCI - Canada"
     },
     {
      "allocation": "NA",
@@ -25507,29 +25831,29 @@
     }
    ]
   },
-  "fetched_at": "2026-12-13T21:36:52+00:00",
+  "fetched_at": "2026-12-15T13:56:38+00:00",
   "raw_counts": {
-   "blackrock": 1,
+   "blackrock": 2,
    "braingate": 8,
-   "breath": 32,
+   "breath": 33,
    "dhea": 13,
    "dispenza": 6,
    "dq": 6,
-   "exercise": 77,
+   "exercise": 78,
    "fasting": 66,
-   "fisetin": 9,
+   "fisetin": 10,
    "hsd1": 18,
    "metformin": 25,
    "mindbody": 67,
    "movement": 59,
    "mtor": 25,
-   "neuralink": 8,
+   "neuralink": 9,
    "onward": 6,
    "paradromics": 1,
-   "sleep": 16,
+   "sleep": 17,
    "synchron": 7,
    "thermal": 9
   }
  },
- "fetched_at": "2026-12-13T21:36:52.148065+00:00"
+ "fetched_at": "2026-12-15T13:56:38.602107+00:00"
 }
