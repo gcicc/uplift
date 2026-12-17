@@ -11697,9 +11697,7 @@
      "allocation": "RANDOMIZED",
      "collaborators": [],
      "conditions": [
-      "Aging",
-      "Cardiovascular Disease",
-      "Diabetes Mellitus"
+      "Aging"
      ],
      "enrollment": 48,
      "enrollment_type": null,
@@ -11712,21 +11710,22 @@
       "Exercise"
      ],
      "keywords": [
-      "Longevity",
-      "Dietary restriction",
-      "Physical activity",
-      "Weight Loss",
-      "Diabetes"
+      "Diet",
+      "Caloric Restriction",
+      "Exercise",
+      "Energy Metabolism",
+      "Primary Aging",
+      "Secondary Aging"
      ],
      "last_update": "2009-12-11",
      "lead_sponsor": "National Institute on Aging (NIA)",
      "masking": "SINGLE",
-     "nct": "NCT00099151",
-     "official_title": "Metabolic Adaptations to Six Month Caloric Restriction",
+     "nct": "NCT00099138",
+     "official_title": "Caloric Restriction and Aging in Humans",
      "phases": [
-      "NA"
+      "PHASE1"
      ],
-     "primary_completion": "2006-05",
+     "primary_completion": "2006-02",
      "primary_completion_type": "ACTUAL",
      "primary_outcome": null,
      "primary_outcomes": [],
@@ -11735,7 +11734,7 @@
      "start_type": null,
      "status": "COMPLETED",
      "study_type": "INTERVENTIONAL",
-     "title": "CALERIE (PBRC, Baton Rouge) - Comprehensive Assessment of Long-Term Effects of Reducing Intake of Energy"
+     "title": "CALERIE (Washington University): Comprehensive Assessment of Long-term Effects of Reducing Intake of Energy"
     },
     {
      "allocation": "RANDOMIZED",
@@ -11781,7 +11780,9 @@
      "allocation": "RANDOMIZED",
      "collaborators": [],
      "conditions": [
-      "Aging"
+      "Aging",
+      "Cardiovascular Disease",
+      "Diabetes Mellitus"
      ],
      "enrollment": 48,
      "enrollment_type": null,
@@ -11794,22 +11795,21 @@
       "Exercise"
      ],
      "keywords": [
-      "Diet",
-      "Caloric Restriction",
-      "Exercise",
-      "Energy Metabolism",
-      "Primary Aging",
-      "Secondary Aging"
+      "Longevity",
+      "Dietary restriction",
+      "Physical activity",
+      "Weight Loss",
+      "Diabetes"
      ],
      "last_update": "2009-12-11",
      "lead_sponsor": "National Institute on Aging (NIA)",
      "masking": "SINGLE",
-     "nct": "NCT00099138",
-     "official_title": "Caloric Restriction and Aging in Humans",
+     "nct": "NCT00099151",
+     "official_title": "Metabolic Adaptations to Six Month Caloric Restriction",
      "phases": [
-      "PHASE1"
+      "NA"
      ],
-     "primary_completion": "2006-02",
+     "primary_completion": "2006-05",
      "primary_completion_type": "ACTUAL",
      "primary_outcome": null,
      "primary_outcomes": [],
@@ -11818,7 +11818,7 @@
      "start_type": null,
      "status": "COMPLETED",
      "study_type": "INTERVENTIONAL",
-     "title": "CALERIE (Washington University): Comprehensive Assessment of Long-term Effects of Reducing Intake of Energy"
+     "title": "CALERIE (PBRC, Baton Rouge) - Comprehensive Assessment of Long-Term Effects of Reducing Intake of Energy"
     },
     {
      "allocation": "RANDOMIZED",
@@ -11994,52 +11994,6 @@
     },
     {
      "allocation": "RANDOMIZED",
-     "collaborators": [
-      "National Institute on Aging (NIA)"
-     ],
-     "conditions": [
-      "Aging",
-      "Endothelial Dysfunction",
-      "Cellular Senescence"
-     ],
-     "enrollment": 136,
-     "enrollment_type": "ESTIMATED",
-     "first_submitted": "2026-10-06",
-     "has_protocol": false,
-     "has_results": false,
-     "has_sap": false,
-     "interventions": [
-      "Fisetin",
-      "Placebo"
-     ],
-     "keywords": [],
-     "last_update": "2026-10-15",
-     "lead_sponsor": "University of Colorado, Boulder",
-     "masking": "TRIPLE",
-     "nct": "NCT07871162",
-     "official_title": "Targeting Cellular Senescence With Fisetin for Improving Vascular Endothelial Function in Older Adults",
-     "phases": [
-      "PHASE2"
-     ],
-     "primary_completion": "2031-03",
-     "primary_completion_type": "ESTIMATED",
-     "primary_outcome": "Change from baseline in endothelial function at 3 months",
-     "primary_outcomes": [
-      {
-       "description": "Brachial artery flow-mediated dilation",
-       "measure": "Change from baseline in endothelial function at 3 months",
-       "timeFrame": "3 months"
-      }
-     ],
-     "results_posted": null,
-     "start": "2026-11",
-     "start_type": "ESTIMATED",
-     "status": "NOT_YET_RECRUITING",
-     "study_type": "INTERVENTIONAL",
-     "title": "Fisetin for Improving Vascular Function in Older Adults: A Phase II Clinical Trial"
-    },
-    {
-     "allocation": "RANDOMIZED",
      "collaborators": [],
      "conditions": [
       "Age-Related Lung Function Decline"
@@ -12096,6 +12050,52 @@
      "status": "RECRUITING",
      "study_type": "INTERVENTIONAL",
      "title": "Ongoing Lung Decline With Age Intensified Response"
+    },
+    {
+     "allocation": "RANDOMIZED",
+     "collaborators": [
+      "National Institute on Aging (NIA)"
+     ],
+     "conditions": [
+      "Aging",
+      "Endothelial Dysfunction",
+      "Cellular Senescence"
+     ],
+     "enrollment": 136,
+     "enrollment_type": "ESTIMATED",
+     "first_submitted": "2026-10-06",
+     "has_protocol": false,
+     "has_results": false,
+     "has_sap": false,
+     "interventions": [
+      "Fisetin",
+      "Placebo"
+     ],
+     "keywords": [],
+     "last_update": "2026-10-15",
+     "lead_sponsor": "University of Colorado, Boulder",
+     "masking": "TRIPLE",
+     "nct": "NCT07871162",
+     "official_title": "Targeting Cellular Senescence With Fisetin for Improving Vascular Endothelial Function in Older Adults",
+     "phases": [
+      "PHASE2"
+     ],
+     "primary_completion": "2031-03",
+     "primary_completion_type": "ESTIMATED",
+     "primary_outcome": "Change from baseline in endothelial function at 3 months",
+     "primary_outcomes": [
+      {
+       "description": "Brachial artery flow-mediated dilation",
+       "measure": "Change from baseline in endothelial function at 3 months",
+       "timeFrame": "3 months"
+      }
+     ],
+     "results_posted": null,
+     "start": "2026-11",
+     "start_type": "ESTIMATED",
+     "status": "NOT_YET_RECRUITING",
+     "study_type": "INTERVENTIONAL",
+     "title": "Fisetin for Improving Vascular Function in Older Adults: A Phase II Clinical Trial"
     },
     {
      "allocation": "RANDOMIZED",
@@ -12846,6 +12846,122 @@
     {
      "allocation": "RANDOMIZED",
      "collaborators": [
+      "ICON plc"
+     ],
+     "conditions": [
+      "Safety",
+      "Peripheral Neuropathy",
+      "Cortisol",
+      "Central Nervous System",
+      "Cognitive Function",
+      "Healthy Ageing",
+      "Small Fibre Neuropathy",
+      "Cerebrospinal Fluid",
+      "Electrocardiography"
+     ],
+     "enrollment": 42,
+     "enrollment_type": "ACTUAL",
+     "first_submitted": "2019-01-23",
+     "has_protocol": false,
+     "has_results": false,
+     "has_sap": false,
+     "interventions": [
+      "Xanamem",
+      "Matching Placebo"
+     ],
+     "keywords": [
+      "Actinogen",
+      "Xanamem",
+      "UE2343",
+      "Cortisol",
+      "11\u03b2-HSD1",
+      "11-beta-Hydroxysteroid Dehydrogenase Type 1",
+      "Healthy Ageing",
+      "Peripheral Neuropathy",
+      "Safety",
+      "Dose Escalation",
+      "Elderly",
+      "XanaHES",
+      "emestedastat"
+     ],
+     "last_update": "2025-01-22",
+     "lead_sponsor": "Actinogen Medical",
+     "masking": "SINGLE",
+     "nct": "NCT03830762",
+     "official_title": "XanaHES: A Phase I, Single Blinded, Central Reader Blinded, Placebo-Controlled, Dose Escalation Study of Xanamem\u2122 to Assess Safety and Tolerability in Healthy Elderly Subjects",
+     "phases": [
+      "PHASE1"
+     ],
+     "primary_completion": "2019-12-07",
+     "primary_completion_type": "ACTUAL",
+     "primary_outcome": "Incidence of Treatment-Emergent Adverse Events (AEs)",
+     "primary_outcomes": [
+      {
+       "description": "The number, type, and severity of treatment-emergent adverse events (AEs) that are reported from Screening Visit to Follow-up Visit will be collected and evaluated.",
+       "measure": "Incidence of Treatment-Emergent Adverse Events (AEs)",
+       "timeFrame": "20 Weeks (Screening up to Week 16 Follow-Up [4 Weeks Post Last Dose of Study Drug \u00b1 4 Days])"
+      },
+      {
+       "description": "Collection of blood samples for clinical laboratory testing to assess any clinically significant changes in standard serum chemistry measures.",
+       "measure": "Incidence of Clinically Significant Changes in Serum Biomarker Levels in a Standard Serum Chemistry Panel",
+       "timeFrame": "Screening up to Week 16 (Follow-Up [4 Weeks Post Last Dose of Study Drug \u00b1 4 Days])"
+      },
+      {
+       "description": "Collection of blood samples for clinical laboratory testing to assess any clinically significant changes in standard haematology measures.",
+       "measure": "Incidence of Clinically Significant Laboratory Haematological Biomarker Levels in a Standard Haematology Panel.",
+       "timeFrame": "Screening up to Week 16 (Follow-Up [4 Weeks Post Last Dose of Study Drug \u00b1 4 Days])"
+      },
+      {
+       "description": "Evaluation of any clinically significant changes or abnormalities reported following a standard Physical Examination.",
+       "measure": "Incidence of Clinically Significant Changes or Abnormalities Following Physical Examination",
+       "timeFrame": "Screening up to Week 16 (Follow-Up) and Unscheduled Safety Visit throughout duration of study up to Week 16 (Follow-Up Visit [4 Weeks Post Last Dose of Study Drug \u00b1 4 Days])"
+      },
+      {
+       "description": "Nerve Conduction assessments will be used to detect presence and severity of nerve damage.",
+       "measure": "Nerve Conduction Assessments",
+       "timeFrame": "Screening up to Week 16 (Follow-Up Visit [4 Weeks Post Last Dose of Study Drug \u00b1 4 Days])"
+      },
+      {
+       "description": "Changes in the Neuropathy Total Symptom Score (NTSS-6) administered by a physician to assess a subjects' medical history. Each item will also be graded for its frequency and intensity, adding up to a total score from \"0\" to \"21.96\" points. A total score of \\> 6 would exclude the subject from the study.",
+       "measure": "Neuropathy Total Symptom Score-6 (NTSS-6)",
+       "timeFrame": "Screening, Week 2, Week 4, Week 8, Week 12 (End of Treatment), Week 16 (Follow-Up) and Telephone Contact (Ad Hoc)"
+      },
+      {
+       "description": "Changes in Toronto Clinical Neuropathy Score (TCNS) to detect for neuropathy out of a total score of 19; scales are defined as follows: 0-5 = no neuropathy; 6-8 = mild neuropathy; 9-11 = moderate neuropathy; \u2265 12 = severe neuropathy.",
+       "measure": "Toronto Clinical Neuropathy Score (TCNS)",
+       "timeFrame": "Screening, Week 2, Week 4, Week 8, Week 12 (End of Treatment), Week 16 (Follow-Up) and Telephone Contact (Ad Hoc)"
+      },
+      {
+       "description": "A 3mm skin sample will be taken via skin punch biopsy to detect intra-epidermal nerve fiber density; this allows for the objectification and quantification of a small-fiber neuropathy.",
+       "measure": "Skin Biopsy",
+       "timeFrame": "At Baseline and Week 12 (End of Treatment)"
+      },
+      {
+       "description": "Thermal sensory testing using Quantitative Sensory Testing (QST) for cold, warm and heat pain to detect peripheral nerve disorders.",
+       "measure": "Quantitative Sensory Testing (QST)",
+       "timeFrame": "Screening up to Week 16 (Follow-Up Visit [4 Weeks Post Last Dose of Study Drug \u00b1 4 Days])"
+      },
+      {
+       "description": "Any change in Columbia Suicide Severity Rating Scale (CSSRS) will assess suicidal ideation and behaviour.\n\n* Suicidal ideation score: Any score greater than 0 is important and may indicate the need for mental health intervention.\n* Suicidal ideation intensity rating: The five intensity item scores create a total score (range 0 to 25) to represent the intensity rating, if the patient did not endors",
+       "measure": "Columbia Suicide Severity Rating Scale (CSSRS)",
+       "timeFrame": "Screening, Baseline, Week 2, Week 4, Week 8, Week 12 (End of Treatment), Week 16 (Follow-Up)"
+      },
+      {
+       "description": "Any clinically significant electrocardiogram (ECG) abnormalities will be recorded, including corrected QT interval (QTc) of \\> 500 msec.",
+       "measure": "Electrocardiogram (ECG)",
+       "timeFrame": "Screening up to Week 16 (Follow-Up Visit [4 Weeks Post Last Dose of Study Drug \u00b1 4 Days])"
+      }
+     ],
+     "results_posted": null,
+     "start": "2019-01-21",
+     "start_type": "ACTUAL",
+     "status": "COMPLETED",
+     "study_type": "INTERVENTIONAL",
+     "title": "Xanamem\u2122 in Healthy Elderly Subjects"
+    },
+    {
+     "allocation": "RANDOMIZED",
+     "collaborators": [
       "Novotech (Australia) Pty Limited",
       "Linear Clinical Research"
      ],
@@ -12977,122 +13093,6 @@
      "status": "COMPLETED",
      "study_type": "INTERVENTIONAL",
      "title": "Xanamem\u00ae in Adults With Major Depressive Disorder and Impaired Cognition (XanaCIDD)"
-    },
-    {
-     "allocation": "RANDOMIZED",
-     "collaborators": [
-      "ICON plc"
-     ],
-     "conditions": [
-      "Safety",
-      "Peripheral Neuropathy",
-      "Cortisol",
-      "Central Nervous System",
-      "Cognitive Function",
-      "Healthy Ageing",
-      "Small Fibre Neuropathy",
-      "Cerebrospinal Fluid",
-      "Electrocardiography"
-     ],
-     "enrollment": 42,
-     "enrollment_type": "ACTUAL",
-     "first_submitted": "2019-01-23",
-     "has_protocol": false,
-     "has_results": false,
-     "has_sap": false,
-     "interventions": [
-      "Xanamem",
-      "Matching Placebo"
-     ],
-     "keywords": [
-      "Actinogen",
-      "Xanamem",
-      "UE2343",
-      "Cortisol",
-      "11\u03b2-HSD1",
-      "11-beta-Hydroxysteroid Dehydrogenase Type 1",
-      "Healthy Ageing",
-      "Peripheral Neuropathy",
-      "Safety",
-      "Dose Escalation",
-      "Elderly",
-      "XanaHES",
-      "emestedastat"
-     ],
-     "last_update": "2025-01-22",
-     "lead_sponsor": "Actinogen Medical",
-     "masking": "SINGLE",
-     "nct": "NCT03830762",
-     "official_title": "XanaHES: A Phase I, Single Blinded, Central Reader Blinded, Placebo-Controlled, Dose Escalation Study of Xanamem\u2122 to Assess Safety and Tolerability in Healthy Elderly Subjects",
-     "phases": [
-      "PHASE1"
-     ],
-     "primary_completion": "2019-12-07",
-     "primary_completion_type": "ACTUAL",
-     "primary_outcome": "Incidence of Treatment-Emergent Adverse Events (AEs)",
-     "primary_outcomes": [
-      {
-       "description": "The number, type, and severity of treatment-emergent adverse events (AEs) that are reported from Screening Visit to Follow-up Visit will be collected and evaluated.",
-       "measure": "Incidence of Treatment-Emergent Adverse Events (AEs)",
-       "timeFrame": "20 Weeks (Screening up to Week 16 Follow-Up [4 Weeks Post Last Dose of Study Drug \u00b1 4 Days])"
-      },
-      {
-       "description": "Collection of blood samples for clinical laboratory testing to assess any clinically significant changes in standard serum chemistry measures.",
-       "measure": "Incidence of Clinically Significant Changes in Serum Biomarker Levels in a Standard Serum Chemistry Panel",
-       "timeFrame": "Screening up to Week 16 (Follow-Up [4 Weeks Post Last Dose of Study Drug \u00b1 4 Days])"
-      },
-      {
-       "description": "Collection of blood samples for clinical laboratory testing to assess any clinically significant changes in standard haematology measures.",
-       "measure": "Incidence of Clinically Significant Laboratory Haematological Biomarker Levels in a Standard Haematology Panel.",
-       "timeFrame": "Screening up to Week 16 (Follow-Up [4 Weeks Post Last Dose of Study Drug \u00b1 4 Days])"
-      },
-      {
-       "description": "Evaluation of any clinically significant changes or abnormalities reported following a standard Physical Examination.",
-       "measure": "Incidence of Clinically Significant Changes or Abnormalities Following Physical Examination",
-       "timeFrame": "Screening up to Week 16 (Follow-Up) and Unscheduled Safety Visit throughout duration of study up to Week 16 (Follow-Up Visit [4 Weeks Post Last Dose of Study Drug \u00b1 4 Days])"
-      },
-      {
-       "description": "Nerve Conduction assessments will be used to detect presence and severity of nerve damage.",
-       "measure": "Nerve Conduction Assessments",
-       "timeFrame": "Screening up to Week 16 (Follow-Up Visit [4 Weeks Post Last Dose of Study Drug \u00b1 4 Days])"
-      },
-      {
-       "description": "Changes in the Neuropathy Total Symptom Score (NTSS-6) administered by a physician to assess a subjects' medical history. Each item will also be graded for its frequency and intensity, adding up to a total score from \"0\" to \"21.96\" points. A total score of \\> 6 would exclude the subject from the study.",
-       "measure": "Neuropathy Total Symptom Score-6 (NTSS-6)",
-       "timeFrame": "Screening, Week 2, Week 4, Week 8, Week 12 (End of Treatment), Week 16 (Follow-Up) and Telephone Contact (Ad Hoc)"
-      },
-      {
-       "description": "Changes in Toronto Clinical Neuropathy Score (TCNS) to detect for neuropathy out of a total score of 19; scales are defined as follows: 0-5 = no neuropathy; 6-8 = mild neuropathy; 9-11 = moderate neuropathy; \u2265 12 = severe neuropathy.",
-       "measure": "Toronto Clinical Neuropathy Score (TCNS)",
-       "timeFrame": "Screening, Week 2, Week 4, Week 8, Week 12 (End of Treatment), Week 16 (Follow-Up) and Telephone Contact (Ad Hoc)"
-      },
-      {
-       "description": "A 3mm skin sample will be taken via skin punch biopsy to detect intra-epidermal nerve fiber density; this allows for the objectification and quantification of a small-fiber neuropathy.",
-       "measure": "Skin Biopsy",
-       "timeFrame": "At Baseline and Week 12 (End of Treatment)"
-      },
-      {
-       "description": "Thermal sensory testing using Quantitative Sensory Testing (QST) for cold, warm and heat pain to detect peripheral nerve disorders.",
-       "measure": "Quantitative Sensory Testing (QST)",
-       "timeFrame": "Screening up to Week 16 (Follow-Up Visit [4 Weeks Post Last Dose of Study Drug \u00b1 4 Days])"
-      },
-      {
-       "description": "Any change in Columbia Suicide Severity Rating Scale (CSSRS) will assess suicidal ideation and behaviour.\n\n* Suicidal ideation score: Any score greater than 0 is important and may indicate the need for mental health intervention.\n* Suicidal ideation intensity rating: The five intensity item scores create a total score (range 0 to 25) to represent the intensity rating, if the patient did not endors",
-       "measure": "Columbia Suicide Severity Rating Scale (CSSRS)",
-       "timeFrame": "Screening, Baseline, Week 2, Week 4, Week 8, Week 12 (End of Treatment), Week 16 (Follow-Up)"
-      },
-      {
-       "description": "Any clinically significant electrocardiogram (ECG) abnormalities will be recorded, including corrected QT interval (QTc) of \\> 500 msec.",
-       "measure": "Electrocardiogram (ECG)",
-       "timeFrame": "Screening up to Week 16 (Follow-Up Visit [4 Weeks Post Last Dose of Study Drug \u00b1 4 Days])"
-      }
-     ],
-     "results_posted": null,
-     "start": "2019-01-21",
-     "start_type": "ACTUAL",
-     "status": "COMPLETED",
-     "study_type": "INTERVENTIONAL",
-     "title": "Xanamem\u2122 in Healthy Elderly Subjects"
     },
     {
      "allocation": "NA",
@@ -14793,60 +14793,6 @@
      ],
      "conditions": [
       "Aging",
-      "MCI"
-     ],
-     "enrollment": 90,
-     "enrollment_type": "ESTIMATED",
-     "first_submitted": "2024-10-07",
-     "has_protocol": false,
-     "has_results": false,
-     "has_sap": false,
-     "interventions": [
-      "MediTrain",
-      "Worder",
-      "noninvasive neurostimulation device",
-      "wrist worn multi-sensor watches"
-     ],
-     "keywords": [
-      "healthy aging",
-      "cognitive decline",
-      "prevention",
-      "brain stimulation",
-      "attention",
-      "memory"
-     ],
-     "last_update": "2026-08-24",
-     "lead_sponsor": "University of California, San Francisco",
-     "masking": "TRIPLE",
-     "nct": "NCT06633952",
-     "official_title": "Accelerating Cognitive Gains From Digital Meditation With Noninvasive Brain Stimulation: A Pilot Study in MCI",
-     "phases": [
-      "NA"
-     ],
-     "primary_completion": "2026-08-31",
-     "primary_completion_type": "ESTIMATED",
-     "primary_outcome": "Mean change on the Continuous Performance Task (CPT) over time",
-     "primary_outcomes": [
-      {
-       "description": "The CPT is a 23-minute task, where participants are instructed to respond to target stimuli (squares at the top of the screen) and withhold responses to non-target stimuli (squares at the bottom of the screen). Performance will be quantified as: (1) mean reaction times, (2) standard deviation of reaction times (RTV), and (3) d-prime (comparing correct target detections or 'hits' to incorrect non-t",
-       "measure": "Mean change on the Continuous Performance Task (CPT) over time",
-       "timeFrame": "baseline and immediate follow-up"
-      }
-     ],
-     "results_posted": null,
-     "start": "2024-08-31",
-     "start_type": "ACTUAL",
-     "status": "ACTIVE_NOT_RECRUITING",
-     "study_type": "INTERVENTIONAL",
-     "title": "Accelerating Cognitive Gains From Digital Inverventions With Noninvasive Brain Stimulation"
-    },
-    {
-     "allocation": "RANDOMIZED",
-     "collaborators": [
-      "National Institute on Aging (NIA)"
-     ],
-     "conditions": [
-      "Aging",
       "MCI",
       "Cognitive Decline"
      ],
@@ -14897,6 +14843,60 @@
      "status": "RECRUITING",
      "study_type": "INTERVENTIONAL",
      "title": "Enhancing Attention and Wellbeing Using Digital Therapeutics"
+    },
+    {
+     "allocation": "RANDOMIZED",
+     "collaborators": [
+      "National Institute on Aging (NIA)"
+     ],
+     "conditions": [
+      "Aging",
+      "MCI"
+     ],
+     "enrollment": 90,
+     "enrollment_type": "ESTIMATED",
+     "first_submitted": "2024-10-07",
+     "has_protocol": false,
+     "has_results": false,
+     "has_sap": false,
+     "interventions": [
+      "MediTrain",
+      "Worder",
+      "noninvasive neurostimulation device",
+      "wrist worn multi-sensor watches"
+     ],
+     "keywords": [
+      "healthy aging",
+      "cognitive decline",
+      "prevention",
+      "brain stimulation",
+      "attention",
+      "memory"
+     ],
+     "last_update": "2026-08-24",
+     "lead_sponsor": "University of California, San Francisco",
+     "masking": "TRIPLE",
+     "nct": "NCT06633952",
+     "official_title": "Accelerating Cognitive Gains From Digital Meditation With Noninvasive Brain Stimulation: A Pilot Study in MCI",
+     "phases": [
+      "NA"
+     ],
+     "primary_completion": "2026-08-31",
+     "primary_completion_type": "ESTIMATED",
+     "primary_outcome": "Mean change on the Continuous Performance Task (CPT) over time",
+     "primary_outcomes": [
+      {
+       "description": "The CPT is a 23-minute task, where participants are instructed to respond to target stimuli (squares at the top of the screen) and withhold responses to non-target stimuli (squares at the bottom of the screen). Performance will be quantified as: (1) mean reaction times, (2) standard deviation of reaction times (RTV), and (3) d-prime (comparing correct target detections or 'hits' to incorrect non-t",
+       "measure": "Mean change on the Continuous Performance Task (CPT) over time",
+       "timeFrame": "baseline and immediate follow-up"
+      }
+     ],
+     "results_posted": null,
+     "start": "2024-08-31",
+     "start_type": "ACTUAL",
+     "status": "ACTIVE_NOT_RECRUITING",
+     "study_type": "INTERVENTIONAL",
+     "title": "Accelerating Cognitive Gains From Digital Inverventions With Noninvasive Brain Stimulation"
     },
     {
      "allocation": "RANDOMIZED",
@@ -16692,6 +16692,62 @@
      "collaborators": [],
      "conditions": [
       "Exercise Training",
+      "Neurocognitive Function",
+      "Aging"
+     ],
+     "enrollment": 120,
+     "enrollment_type": "ESTIMATED",
+     "first_submitted": "2021-09-26",
+     "has_protocol": false,
+     "has_results": false,
+     "has_sap": false,
+     "interventions": [
+      "Integrated Intervention Group (IIG)",
+      "Control Group"
+     ],
+     "keywords": [
+      "physical fitness",
+      "meditation",
+      "social interaction",
+      "Apolipoprotein E",
+      "aging",
+      "event-related potential"
+     ],
+     "last_update": "2023-11-27",
+     "lead_sponsor": "National Taiwan Normal University",
+     "masking": "SINGLE",
+     "nct": "NCT05101174",
+     "official_title": "Effects of an Integrated Intervention Program on Neurocognition in Late-Middle-Aged and Older Adults Relative to ApoE Genotypes: An ERP Study",
+     "phases": [
+      "NA"
+     ],
+     "primary_completion": "2025-03",
+     "primary_completion_type": "ESTIMATED",
+     "primary_outcome": "Inhibition: Changes in Stroop test performance",
+     "primary_outcomes": [
+      {
+       "description": "The computerized Stroop test is administrated to assess participants' inhibitory function, and the changes in Stroop test performance from baseline to end of the intervention (i.e., month 6) will be examined.",
+       "measure": "Inhibition: Changes in Stroop test performance",
+       "timeFrame": "30 minutes each at the baseline and at month 6"
+      },
+      {
+       "description": "The neuroelectrical activities during the computerized cognitive tasks is recorded and analyzed using the Neuroscan system. Changes in the neuroelectrical activities from baseline to end of the intervention (i.e., month 6) will be examined.",
+       "measure": "Changes in neuroelectrical activities",
+       "timeFrame": "60 minutes each at baseline and at month 6"
+      }
+     ],
+     "results_posted": null,
+     "start": "2022-04-11",
+     "start_type": "ACTUAL",
+     "status": "UNKNOWN",
+     "study_type": "INTERVENTIONAL",
+     "title": "Exercise and Neurocognition in Adults Relative to ApoE Genotype"
+    },
+    {
+     "allocation": "RANDOMIZED",
+     "collaborators": [],
+     "conditions": [
+      "Exercise Training",
       "Executive Function",
       "Aging"
      ],
@@ -16748,62 +16804,6 @@
      "status": "UNKNOWN",
      "study_type": "INTERVENTIONAL",
      "title": "Multi-Domain Exercise and Memory in Adults Relative to ApoE Genotype: A fMRI Study"
-    },
-    {
-     "allocation": "RANDOMIZED",
-     "collaborators": [],
-     "conditions": [
-      "Exercise Training",
-      "Neurocognitive Function",
-      "Aging"
-     ],
-     "enrollment": 120,
-     "enrollment_type": "ESTIMATED",
-     "first_submitted": "2021-09-26",
-     "has_protocol": false,
-     "has_results": false,
-     "has_sap": false,
-     "interventions": [
-      "Integrated Intervention Group (IIG)",
-      "Control Group"
-     ],
-     "keywords": [
-      "physical fitness",
-      "meditation",
-      "social interaction",
-      "Apolipoprotein E",
-      "aging",
-      "event-related potential"
-     ],
-     "last_update": "2023-11-27",
-     "lead_sponsor": "National Taiwan Normal University",
-     "masking": "SINGLE",
-     "nct": "NCT05101174",
-     "official_title": "Effects of an Integrated Intervention Program on Neurocognition in Late-Middle-Aged and Older Adults Relative to ApoE Genotypes: An ERP Study",
-     "phases": [
-      "NA"
-     ],
-     "primary_completion": "2025-03",
-     "primary_completion_type": "ESTIMATED",
-     "primary_outcome": "Inhibition: Changes in Stroop test performance",
-     "primary_outcomes": [
-      {
-       "description": "The computerized Stroop test is administrated to assess participants' inhibitory function, and the changes in Stroop test performance from baseline to end of the intervention (i.e., month 6) will be examined.",
-       "measure": "Inhibition: Changes in Stroop test performance",
-       "timeFrame": "30 minutes each at the baseline and at month 6"
-      },
-      {
-       "description": "The neuroelectrical activities during the computerized cognitive tasks is recorded and analyzed using the Neuroscan system. Changes in the neuroelectrical activities from baseline to end of the intervention (i.e., month 6) will be examined.",
-       "measure": "Changes in neuroelectrical activities",
-       "timeFrame": "60 minutes each at baseline and at month 6"
-      }
-     ],
-     "results_posted": null,
-     "start": "2022-04-11",
-     "start_type": "ACTUAL",
-     "status": "UNKNOWN",
-     "study_type": "INTERVENTIONAL",
-     "title": "Exercise and Neurocognition in Adults Relative to ApoE Genotype"
     },
     {
      "allocation": "RANDOMIZED",
@@ -22005,6 +22005,51 @@
     },
     {
      "allocation": "RANDOMIZED",
+     "collaborators": [],
+     "conditions": [
+      "Aging"
+     ],
+     "enrollment": 10,
+     "enrollment_type": "ESTIMATED",
+     "first_submitted": "2022-01-19",
+     "has_protocol": false,
+     "has_results": false,
+     "has_sap": false,
+     "interventions": [
+      "Sirolimus"
+     ],
+     "keywords": [
+      "aging",
+      "sirolimus",
+      "prevention"
+     ],
+     "last_update": "2026-06-25",
+     "lead_sponsor": "Irina Timofte",
+     "masking": "NONE",
+     "nct": "NCT05237687",
+     "official_title": "Sirolimus in Older Adults- Randomized Trial Assessing the Improvement in Phenotypic/Functional Biomarkers of Aging",
+     "phases": [
+      "PHASE2"
+     ],
+     "primary_completion": "2027-11",
+     "primary_completion_type": "ESTIMATED",
+     "primary_outcome": "Phenotypic/functional biomarkers of aging",
+     "primary_outcomes": [
+      {
+       "description": "Phenotypic biomarkers of aging will be measured by SASP (senescence-associated secretory phenotype) index score at 1 year follow-up when compared to elderly patients not receiving sirolimus.",
+       "measure": "Phenotypic/functional biomarkers of aging",
+       "timeFrame": "1 year"
+      }
+     ],
+     "results_posted": null,
+     "start": "2026-03-31",
+     "start_type": "ACTUAL",
+     "status": "RECRUITING",
+     "study_type": "INTERVENTIONAL",
+     "title": "The Role of Sirolimus in Preventing Functional Decline in Older Adults"
+    },
+    {
+     "allocation": "RANDOMIZED",
      "collaborators": [
       "University of Maryland, Baltimore",
       "National Institute on Aging (NIA)"
@@ -22126,51 +22171,6 @@
      "status": "RECRUITING",
      "study_type": "INTERVENTIONAL",
      "title": "MTOR Inhibitors in Older Adults"
-    },
-    {
-     "allocation": "RANDOMIZED",
-     "collaborators": [],
-     "conditions": [
-      "Aging"
-     ],
-     "enrollment": 10,
-     "enrollment_type": "ESTIMATED",
-     "first_submitted": "2022-01-19",
-     "has_protocol": false,
-     "has_results": false,
-     "has_sap": false,
-     "interventions": [
-      "Sirolimus"
-     ],
-     "keywords": [
-      "aging",
-      "sirolimus",
-      "prevention"
-     ],
-     "last_update": "2026-06-25",
-     "lead_sponsor": "Irina Timofte",
-     "masking": "NONE",
-     "nct": "NCT05237687",
-     "official_title": "Sirolimus in Older Adults- Randomized Trial Assessing the Improvement in Phenotypic/Functional Biomarkers of Aging",
-     "phases": [
-      "PHASE2"
-     ],
-     "primary_completion": "2027-11",
-     "primary_completion_type": "ESTIMATED",
-     "primary_outcome": "Phenotypic/functional biomarkers of aging",
-     "primary_outcomes": [
-      {
-       "description": "Phenotypic biomarkers of aging will be measured by SASP (senescence-associated secretory phenotype) index score at 1 year follow-up when compared to elderly patients not receiving sirolimus.",
-       "measure": "Phenotypic/functional biomarkers of aging",
-       "timeFrame": "1 year"
-      }
-     ],
-     "results_posted": null,
-     "start": "2026-03-31",
-     "start_type": "ACTUAL",
-     "status": "RECRUITING",
-     "study_type": "INTERVENTIONAL",
-     "title": "The Role of Sirolimus in Preventing Functional Decline in Older Adults"
     },
     {
      "allocation": "RANDOMIZED",
@@ -23672,49 +23672,6 @@
      "conditions": [
       "Chronic Spinal Cord Injury"
      ],
-     "enrollment": 17,
-     "enrollment_type": "ACTUAL",
-     "first_submitted": "2022-03-09",
-     "has_protocol": false,
-     "has_results": false,
-     "has_sap": false,
-     "interventions": [
-      "LIFT System"
-     ],
-     "keywords": [
-      "SCI, Tetraplegia, ARC therapy"
-     ],
-     "last_update": "2022-09-16",
-     "lead_sponsor": "ONWARD Medical, Inc.",
-     "masking": "NONE",
-     "nct": "NCT05284201",
-     "official_title": "Safety and Performance Assessment of the LIFT System When Used to Support Home-based Upper Extremity Training in Individuals With Spinal Cord Injury.",
-     "phases": [
-      "NA"
-     ],
-     "primary_completion": "2022-06-30",
-     "primary_completion_type": "ACTUAL",
-     "primary_outcome": "Incidence of all adverse events (AEs)",
-     "primary_outcomes": [
-      {
-       "description": "Observational data regarding the incidence of all adverse events related to the use of the study device and treatment procedures will be reported.",
-       "measure": "Incidence of all adverse events (AEs)",
-       "timeFrame": "Through completion of the study, an average of 6 months"
-      }
-     ],
-     "results_posted": null,
-     "start": "2022-03-03",
-     "start_type": "ACTUAL",
-     "status": "COMPLETED",
-     "study_type": "INTERVENTIONAL",
-     "title": "LIFT Home Study of Non-Invasive ARC Therapy for Spinal Cord Injury"
-    },
-    {
-     "allocation": "NA",
-     "collaborators": [],
-     "conditions": [
-      "Chronic Spinal Cord Injury"
-     ],
      "enrollment": 65,
      "enrollment_type": "ACTUAL",
      "first_submitted": "2020-12-04",
@@ -23758,6 +23715,49 @@
      "status": "COMPLETED",
      "study_type": "INTERVENTIONAL",
      "title": "The Up-LIFT Study of Non-Invasive ARC Therapy for Spinal Cord Injury"
+    },
+    {
+     "allocation": "NA",
+     "collaborators": [],
+     "conditions": [
+      "Chronic Spinal Cord Injury"
+     ],
+     "enrollment": 17,
+     "enrollment_type": "ACTUAL",
+     "first_submitted": "2022-03-09",
+     "has_protocol": false,
+     "has_results": false,
+     "has_sap": false,
+     "interventions": [
+      "LIFT System"
+     ],
+     "keywords": [
+      "SCI, Tetraplegia, ARC therapy"
+     ],
+     "last_update": "2022-09-16",
+     "lead_sponsor": "ONWARD Medical, Inc.",
+     "masking": "NONE",
+     "nct": "NCT05284201",
+     "official_title": "Safety and Performance Assessment of the LIFT System When Used to Support Home-based Upper Extremity Training in Individuals With Spinal Cord Injury.",
+     "phases": [
+      "NA"
+     ],
+     "primary_completion": "2022-06-30",
+     "primary_completion_type": "ACTUAL",
+     "primary_outcome": "Incidence of all adverse events (AEs)",
+     "primary_outcomes": [
+      {
+       "description": "Observational data regarding the incidence of all adverse events related to the use of the study device and treatment procedures will be reported.",
+       "measure": "Incidence of all adverse events (AEs)",
+       "timeFrame": "Through completion of the study, an average of 6 months"
+      }
+     ],
+     "results_posted": null,
+     "start": "2022-03-03",
+     "start_type": "ACTUAL",
+     "status": "COMPLETED",
+     "study_type": "INTERVENTIONAL",
+     "title": "LIFT Home Study of Non-Invasive ARC Therapy for Spinal Cord Injury"
     }
    ],
    "paradromics": [
@@ -25831,7 +25831,7 @@
     }
    ]
   },
-  "fetched_at": "2026-12-16T21:04:07+00:00",
+  "fetched_at": "2026-12-17T22:05:31+00:00",
   "raw_counts": {
    "blackrock": 2,
    "braingate": 8,
@@ -25855,5 +25855,5 @@
    "thermal": 9
   }
  },
- "fetched_at": "2026-12-16T21:04:07.191488+00:00"
+ "fetched_at": "2026-12-17T22:05:31.918218+00:00"
 }
